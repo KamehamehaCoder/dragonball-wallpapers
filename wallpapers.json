@@ -3,86 +3,86 @@
   "repository": "KamehamehaCoder/dragonball-wallpapers",
   "branch": "main",
   "raw_base_url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main",
-  "generated_at": "2026-12-27T12:23:02Z",
-  "total_wallpapers": 348,
-  "total_bytes": 228920488,
-  "total_mb": 218.32,
+  "generated_at": "2026-12-27T17:02:47Z",
+  "total_wallpapers": 486,
+  "total_bytes": 361810758,
+  "total_mb": 345.05,
   "facets": {
     "series": {
-      "dbz": 129,
-      "dbs": 52,
-      "movies": 52,
-      "manga": 41,
+      "dbz": 195,
+      "dbs": 89,
+      "movies": 74,
+      "manga": 43,
+      "db": 34,
       "daima": 31,
-      "db": 27,
-      "dbgt": 14,
+      "dbgt": 18,
       "heroes": 1,
       "unknown": 1
     },
     "forms": {
-      "base": 143,
-      "ssj": 85,
-      "kid": 61,
-      "ssj4": 22,
-      "ssj2": 17,
-      "ssb": 13,
-      "fusion": 11,
-      "final-form": 10,
-      "legendary-ssj": 9,
-      "ultimate": 9,
-      "beast": 9,
-      "perfect": 7,
-      "ssj3": 7,
-      "majin": 6,
-      "ssg": 5,
-      "mui": 5,
-      "rose": 5,
-      "ui-sign": 3,
+      "base": 190,
+      "ssj": 99,
+      "kid": 69,
+      "ssj4": 26,
+      "fusion": 25,
+      "ssj2": 25,
+      "ssb": 24,
+      "final-form": 17,
+      "legendary-ssj": 17,
+      "perfect": 14,
+      "beast": 13,
+      "rose": 13,
+      "ssj3": 10,
+      "ultimate": 10,
+      "ssg": 9,
+      "mui": 8,
+      "majin": 7,
+      "full-power": 6,
+      "great-ape": 3,
       "great-saiyaman": 3,
-      "full-power": 3,
-      "orange": 2,
-      "great-ape": 2,
+      "orange": 3,
+      "ui-sign": 3,
       "first-form": 2,
+      "super-17": 2,
+      "ultra-ego": 2,
       "ultra-instinct": 2,
       "evil": 1,
-      "ultra-ego": 1,
-      "wrathful": 1,
-      "super-17": 1
+      "wrathful": 1
     },
     "styles": {
-      "anime": 226,
-      "fanart": 135,
-      "poster": 90,
-      "manga": 86,
-      "minimalist": 63,
-      "retro": 53,
+      "anime": 289,
+      "fanart": 270,
+      "manga": 104,
+      "poster": 94,
+      "minimalist": 83,
+      "painting": 80,
+      "retro": 72,
+      "amoled": 67,
       "game-art": 38,
-      "painting": 28,
-      "amoled": 24,
-      "sketch": 10,
-      "silhouette": 6,
-      "comic": 5,
+      "sketch": 19,
+      "comic": 12,
+      "silhouette": 8,
       "3d": 4,
       "logo": 2,
       "text-quote": 2,
-      "neon": 1,
-      "colored-manga": 1
+      "colored-manga": 1,
+      "neon": 1
     },
     "colors": {
-      "blue": 149,
-      "orange": 140,
-      "white": 137,
-      "gold": 112,
-      "black": 100,
-      "green": 66,
-      "purple": 61,
-      "yellow": 56,
-      "red": 55,
-      "dark": 45,
-      "pink": 39,
-      "cyan": 33,
-      "gray": 27,
-      "silver": 13
+      "white": 231,
+      "blue": 202,
+      "orange": 170,
+      "black": 169,
+      "gold": 158,
+      "purple": 110,
+      "green": 100,
+      "red": 85,
+      "yellow": 68,
+      "dark": 63,
+      "pink": 56,
+      "cyan": 52,
+      "gray": 41,
+      "silver": 19
     }
   },
   "wallpapers": [
@@ -14547,6 +14547,5607 @@
       "bytes": 1486569,
       "md5": "e977a9196d4895e00a87cbf0683c44d9",
       "search_text": "launch motorcycle dragon ball the one poster launch lunch base manga dragon ball manga poster minimalist blue white black manga panel vehicle classic official art portrait manga-panel official-art"
+    },
+    {
+      "id": "dbw-349",
+      "title": "Android 18 Golden Ink Splatter AMOLED",
+      "filename": "349-android-18-golden-ink-splatter-amoled.jpg",
+      "path": "wallpapers/349-android-18-golden-ink-splatter-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/349-android-18-golden-ink-splatter-amoled.jpg",
+      "original_filename": "HaBBrb0W4A8_Fhu.jpg",
+      "characters": [
+        "android-18"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "black"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "splatter",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1884787,
+      "md5": "640c5966562a3f7588f499a11d189b9d",
+      "search_text": "android 18 golden ink splatter amoled android 18 c18 18 lazuli base dbz dragon ball z amoled painting fanart gold yellow black ink splatter portrait"
+    },
+    {
+      "id": "dbw-350",
+      "title": "Android 17 Green Energy Ink AMOLED",
+      "filename": "350-android-17-green-energy-ink-amoled.jpg",
+      "path": "wallpapers/350-android-17-green-energy-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/350-android-17-green-energy-ink-amoled.jpg",
+      "original_filename": "HaBBrb1W0AAQQSr.jpg",
+      "characters": [
+        "android-17"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "splatter",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2288076,
+      "md5": "2a7cada476ea7109653060b58ccb63f2",
+      "search_text": "android 17 green energy ink amoled android 17 c17 17 super 17 base dbs dragon ball super amoled painting fanart green black white ink splatter portrait"
+    },
+    {
+      "id": "dbw-351",
+      "title": "Cooler Final Form Supernova Ink AMOLED",
+      "filename": "351-cooler-final-form-supernova-ink-amoled.jpg",
+      "path": "wallpapers/351-cooler-final-form-supernova-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/351-cooler-final-form-supernova-ink-amoled.jpg",
+      "original_filename": "HaBBrb2W8AAzof9.jpg",
+      "characters": [
+        "cooler"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "supernova",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1623036,
+      "md5": "4982befad9841ab105bb655fa6a1d444",
+      "search_text": "cooler final form supernova ink amoled cooler final form golden movie movies film amoled painting fanart purple black white ink supernova villain"
+    },
+    {
+      "id": "dbw-352",
+      "title": "Shenron Emerald Ink Splatter AMOLED",
+      "filename": "352-shenron-emerald-ink-splatter-amoled.jpg",
+      "path": "wallpapers/352-shenron-emerald-ink-splatter-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/352-shenron-emerald-ink-splatter-amoled.jpg",
+      "original_filename": "HaBBrb5WwAAU2nQ.jpg",
+      "characters": [
+        "shenron"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "dragon",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2193059,
+      "md5": "962d8b21da5a74db482396d50702445a",
+      "search_text": "shenron emerald ink splatter amoled shenron shenlong eternal dragon base dbz dragon ball z amoled painting fanart green black white ink dragon portrait"
+    },
+    {
+      "id": "dbw-353",
+      "title": "Vegito SSB Final Kamehameha Ink AMOLED",
+      "filename": "353-vegito-ssb-final-kamehameha-ink-amoled.jpg",
+      "path": "wallpapers/353-vegito-ssb-final-kamehameha-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/353-vegito-ssb-final-kamehameha-ink-amoled.jpg",
+      "original_filename": "HaBBrbnWEAAr0mt.jpg",
+      "characters": [
+        "vegito"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "kamehameha",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1649275,
+      "md5": "15836e04707bc734ea596543cd225900",
+      "search_text": "vegito ssb final kamehameha ink amoled vegito vegetto vegeto ssb ssgss super saiyan blue blue fusion dbs dragon ball super amoled painting fanart cyan black white ink kamehameha action"
+    },
+    {
+      "id": "dbw-354",
+      "title": "Gohan Beast Purple Lightning Ink AMOLED",
+      "filename": "354-gohan-beast-purple-lightning-ink-amoled.jpg",
+      "path": "wallpapers/354-gohan-beast-purple-lightning-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/354-gohan-beast-purple-lightning-ink-amoled.jpg",
+      "original_filename": "HaBBrbnXMAAPDda.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "beast"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "silver",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "lightning",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1794906,
+      "md5": "e9e58db4a1bcd4a26d9bc0c280f0c6ce",
+      "search_text": "gohan beast purple lightning ink amoled gohan son gohan beast gohan beast movie movies film amoled painting fanart purple silver black white ink lightning portrait"
+    },
+    {
+      "id": "dbw-355",
+      "title": "Goku Base Kamehameha Orange Ink AMOLED",
+      "filename": "355-goku-base-kamehameha-orange-ink-amoled.jpg",
+      "path": "wallpapers/355-goku-base-kamehameha-orange-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/355-goku-base-kamehameha-orange-ink-amoled.jpg",
+      "original_filename": "HaBBrbnXsAAAoBL.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "kamehameha",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1719393,
+      "md5": "536c815c5c1653e404489767a48b1f84",
+      "search_text": "goku base kamehameha orange ink amoled goku son goku kakarot kakarotto base dbz dragon ball z amoled painting fanart orange blue black white ink kamehameha action"
+    },
+    {
+      "id": "dbw-356",
+      "title": "Broly Super LSSJ Silhouette Green Ink AMOLED",
+      "filename": "356-broly-super-lssj-silhouette-green-ink-amoled.jpg",
+      "path": "wallpapers/356-broly-super-lssj-silhouette-green-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/356-broly-super-lssj-silhouette-green-ink-amoled.jpg",
+      "original_filename": "HaBBrbqWsAA6iZn.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "silhouette",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "silhouette",
+        "saiyan"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1896921,
+      "md5": "1db4092096d5b4cde5ffc2ff44d33b09",
+      "search_text": "broly super lssj silhouette green ink amoled broly legendary ssj lssj legendary super saiyan full power ssj movie movies film amoled silhouette fanart green black ink saiyan"
+    },
+    {
+      "id": "dbw-357",
+      "title": "Kid Buu Pink Vanishing Ball Ink AMOLED",
+      "filename": "357-kid-buu-pink-vanishing-ball-ink-amoled.jpg",
+      "path": "wallpapers/357-kid-buu-pink-vanishing-ball-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/357-kid-buu-pink-vanishing-ball-ink-amoled.jpg",
+      "original_filename": "HaBBrbsW4AANmAx.jpg",
+      "characters": [
+        "kid-buu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "villain",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1936261,
+      "md5": "12c6d84ce7f85b6b1940e23922fa7c72",
+      "search_text": "kid buu pink vanishing ball ink amoled kid buu buu pure buu base dbz dragon ball z amoled painting fanart pink black white ink villain action"
+    },
+    {
+      "id": "dbw-358",
+      "title": "Perfect Cell Green Aura Silhouette Ink AMOLED",
+      "filename": "358-perfect-cell-green-aura-silhouette-ink-amoled.jpg",
+      "path": "wallpapers/358-perfect-cell-green-aura-silhouette-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/358-perfect-cell-green-aura-silhouette-ink-amoled.jpg",
+      "original_filename": "HaBBrbsWAAE1mbl.jpg",
+      "characters": [
+        "cell"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "silhouette",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "silhouette",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2234292,
+      "md5": "acaeb921b1292f936228783b512a29fc",
+      "search_text": "perfect cell green aura silhouette ink amoled cell perfect perfect cell dbz dragon ball z amoled silhouette fanart green black white ink villain"
+    },
+    {
+      "id": "dbw-359",
+      "title": "Bardock Battle Damaged Red Ink AMOLED",
+      "filename": "359-bardock-battle-damaged-red-ink-amoled.jpg",
+      "path": "wallpapers/359-bardock-battle-damaged-red-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/359-bardock-battle-damaged-red-ink-amoled.jpg",
+      "original_filename": "HaBBrbuXQAAW0PR.jpg",
+      "characters": [
+        "bardock"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "orange"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "saiyan",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1326046,
+      "md5": "0daf8d89b349d9bdc77bd9fb453e60dd",
+      "search_text": "bardock battle damaged red ink amoled bardock base dbz dragon ball z amoled painting fanart red black orange ink saiyan action"
+    },
+    {
+      "id": "dbw-360",
+      "title": "Jiren Full Power Crimson Ink AMOLED",
+      "filename": "360-jiren-full-power-crimson-ink-amoled.jpg",
+      "path": "wallpapers/360-jiren-full-power-crimson-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/360-jiren-full-power-crimson-ink-amoled.jpg",
+      "original_filename": "HaBBrbwWgAAHYbf.jpg",
+      "characters": [
+        "jiren"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "full-power"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "aura",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1697793,
+      "md5": "9d7d9085c7fd648bfe33e7a696ea2138",
+      "search_text": "jiren full power crimson ink amoled jiren full power dbs dragon ball super amoled painting fanart red black white ink aura portrait"
+    },
+    {
+      "id": "dbw-361",
+      "title": "Gogeta SSB Cyan Kamehameha Ink AMOLED",
+      "filename": "361-gogeta-ssb-cyan-kamehameha-ink-amoled.jpg",
+      "path": "wallpapers/361-gogeta-ssb-cyan-kamehameha-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/361-gogeta-ssb-cyan-kamehameha-ink-amoled.jpg",
+      "original_filename": "HaBBrbwWkAACLU6.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "kamehameha",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1643659,
+      "md5": "e4f70db48c20eecb48295e2aec1f8066",
+      "search_text": "gogeta ssb cyan kamehameha ink amoled gogeta gogetta ssb ssgss super saiyan blue blue fusion movie movies film amoled painting fanart cyan black white ink kamehameha action"
+    },
+    {
+      "id": "dbw-362",
+      "title": "Beerus Purple Hakai Sphere Ink AMOLED",
+      "filename": "362-beerus-purple-hakai-sphere-ink-amoled.jpg",
+      "path": "wallpapers/362-beerus-purple-hakai-sphere-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/362-beerus-purple-hakai-sphere-ink-amoled.jpg",
+      "original_filename": "HaBBrbwWUAAZIBz.jpg",
+      "characters": [
+        "beerus"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "hakai",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1413290,
+      "md5": "5f9d7f3f882a2ebbce55cd6132d2a03c",
+      "search_text": "beerus purple hakai sphere ink amoled beerus base dbs dragon ball super amoled painting fanart purple black white ink hakai portrait"
+    },
+    {
+      "id": "dbw-363",
+      "title": "Piccolo Green Calligraphy Ink AMOLED",
+      "filename": "363-piccolo-green-calligraphy-ink-amoled.jpg",
+      "path": "wallpapers/363-piccolo-green-calligraphy-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/363-piccolo-green-calligraphy-ink-amoled.jpg",
+      "original_filename": "HaBBrbxXsAAdzGV.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "kanji",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2104549,
+      "md5": "25eb84ad48826083e54753622ef7d5dd",
+      "search_text": "piccolo green calligraphy ink amoled piccolo base dbz dragon ball z amoled painting fanart green black white ink kanji action"
+    },
+    {
+      "id": "dbw-364",
+      "title": "Tien Tri-Beam Kikoho Cyan Ink AMOLED",
+      "filename": "364-tien-tri-beam-kikoho-cyan-ink-amoled.jpg",
+      "path": "wallpapers/364-tien-tri-beam-kikoho-cyan-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/364-tien-tri-beam-kikoho-cyan-ink-amoled.jpg",
+      "original_filename": "HaBBrbyXUAAiQDd.jpg",
+      "characters": [
+        "tien"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "kikoho",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1890261,
+      "md5": "627c0f362654e084dc398be05c827633",
+      "search_text": "tien tri-beam kikoho cyan ink amoled tien tenshinhan tienshinhan base dbz dragon ball z amoled painting fanart cyan blue black white ink kikoho action"
+    },
+    {
+      "id": "dbw-365",
+      "title": "Golden Frieza Gold Purple Ink AMOLED",
+      "filename": "365-golden-frieza-gold-purple-ink-amoled.jpg",
+      "path": "wallpapers/365-golden-frieza-gold-purple-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/365-golden-frieza-gold-purple-ink-amoled.jpg",
+      "original_filename": "HaBBrbzWUAADdcv.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "black"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "villain",
+        "golden"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1963760,
+      "md5": "0579e7829f2095713da4239cccae1b2c",
+      "search_text": "golden frieza gold purple ink amoled frieza freeza final form golden dbs dragon ball super amoled painting fanart gold purple black ink villain"
+    },
+    {
+      "id": "dbw-366",
+      "title": "Goku Black Rose Scythe Pink Ink AMOLED",
+      "filename": "366-goku-black-rose-scythe-pink-ink-amoled.jpg",
+      "path": "wallpapers/366-goku-black-rose-scythe-pink-ink-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/366-goku-black-rose-scythe-pink-ink-amoled.jpg",
+      "original_filename": "HaBBrbzXwAAZkVW.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "purple"
+      ],
+      "tags": [
+        "amoled",
+        "ink",
+        "scythe",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1499812,
+      "md5": "47fbf3f591c9a90f4093f7c38eb4708c",
+      "search_text": "goku black rose scythe pink ink amoled goku black black goku rose ssj rose super saiyan rose dbs dragon ball super amoled painting fanart pink black purple ink scythe villain"
+    },
+    {
+      "id": "dbw-367",
+      "title": "Vegeta SSJ Final Flash Desert Sky",
+      "filename": "367-vegeta-ssj-final-flash-desert-sky.jpg",
+      "path": "wallpapers/367-vegeta-ssj-final-flash-desert-sky.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/367-vegeta-ssj-final-flash-desert-sky.jpg",
+      "original_filename": "HaBEoW_XcAApMQ8.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "gold",
+        "yellow",
+        "white"
+      ],
+      "tags": [
+        "final-flash",
+        "desert",
+        "saiyan",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 736,
+      "height": 1472,
+      "aspect": 0.5,
+      "bytes": 118391,
+      "md5": "2fd6fa2ade08d664a76a2f059867ee70",
+      "search_text": "vegeta ssj final flash desert sky vegeta prince vegeta bejita ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z anime fanart blue gold yellow white final-flash desert saiyan action"
+    },
+    {
+      "id": "dbw-368",
+      "title": "King Piccolo on Skull Throne Castle",
+      "filename": "368-king-piccolo-on-skull-throne-castle.jpg",
+      "path": "wallpapers/368-king-piccolo-on-skull-throne-castle.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/368-king-piccolo-on-skull-throne-castle.jpg",
+      "original_filename": "HadgKb5XoAAJAW7.jpg",
+      "characters": [
+        "king-piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "db",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "dark",
+        "purple",
+        "gray"
+      ],
+      "tags": [
+        "throne",
+        "villain",
+        "dark-castle",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 324533,
+      "md5": "bab383e51f2ccc5b271e2e1ce09f6a88",
+      "search_text": "king piccolo on skull throne castle king piccolo piccolo daimao demon king piccolo daimao base db dragon ball classic painting fanart green dark purple gray throne villain dark-castle portrait"
+    },
+    {
+      "id": "dbw-369",
+      "title": "Perfect Cell Arms Crossed Wasteland",
+      "filename": "369-perfect-cell-arms-crossed-wasteland.jpg",
+      "path": "wallpapers/369-perfect-cell-arms-crossed-wasteland.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/369-perfect-cell-arms-crossed-wasteland.jpg",
+      "original_filename": "HadgKbNXwAAYWeE.jpg",
+      "characters": [
+        "cell"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "gray"
+      ],
+      "tags": [
+        "wasteland",
+        "villain",
+        "storm",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 349412,
+      "md5": "e732136d6f162456eca381469dc96003",
+      "search_text": "perfect cell arms crossed wasteland cell perfect perfect cell dbz dragon ball z anime fanart green black gray wasteland villain storm portrait"
+    },
+    {
+      "id": "dbw-370",
+      "title": "Jiren Red Aura Cosmic Arena",
+      "filename": "370-jiren-red-aura-cosmic-arena.jpg",
+      "path": "wallpapers/370-jiren-red-aura-cosmic-arena.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/370-jiren-red-aura-cosmic-arena.jpg",
+      "original_filename": "HadgKgbWAAAvk9Y.jpg",
+      "characters": [
+        "jiren"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "full-power"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "dark",
+        "white"
+      ],
+      "tags": [
+        "space",
+        "aura",
+        "full-body",
+        "tournament"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 322503,
+      "md5": "25647b9965f384a5145123523abed334",
+      "search_text": "jiren red aura cosmic arena jiren full power dbs dragon ball super anime fanart red black dark white space aura full-body tournament"
+    },
+    {
+      "id": "dbw-371",
+      "title": "Broly Super Full Power SSJ Icy Peaks",
+      "filename": "371-broly-super-full-power-ssj-icy-peaks.jpg",
+      "path": "wallpapers/371-broly-super-full-power-ssj-icy-peaks.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/371-broly-super-full-power-ssj-icy-peaks.jpg",
+      "original_filename": "HadgKWcWMAAyBJW.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "cyan",
+        "gold"
+      ],
+      "tags": [
+        "aura",
+        "snow",
+        "saiyan",
+        "power-up"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 417475,
+      "md5": "e0900896b1b226f0423d1bd19aa5a435",
+      "search_text": "broly super full power ssj icy peaks broly legendary ssj lssj legendary super saiyan full power ssj movie movies film anime fanart green cyan gold aura snow saiyan power-up"
+    },
+    {
+      "id": "dbw-372",
+      "title": "Frieza Final Form Death Ball Exploding Planet",
+      "filename": "372-frieza-final-form-death-ball-exploding-planet.jpg",
+      "path": "wallpapers/372-frieza-final-form-death-ball-exploding-planet.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/372-frieza-final-form-death-ball-exploding-planet.jpg",
+      "original_filename": "HadgKWdWIAAi6RP.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "white",
+        "purple",
+        "orange",
+        "dark"
+      ],
+      "tags": [
+        "death-ball",
+        "namek",
+        "space",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 345904,
+      "md5": "aa56b2604d39517b026a7c9a8d16f79f",
+      "search_text": "frieza final form death ball exploding planet frieza freeza final form golden dbz dragon ball z anime fanart white purple orange dark death-ball namek space villain"
+    },
+    {
+      "id": "dbw-373",
+      "title": "Master Roshi Kame House Tropical Beach",
+      "filename": "373-master-roshi-kame-house-tropical-beach.jpg",
+      "path": "wallpapers/373-master-roshi-kame-house-tropical-beach.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/373-master-roshi-kame-house-tropical-beach.jpg",
+      "original_filename": "HadgKWfW0AAIIy3.jpg",
+      "characters": [
+        "master-roshi"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "db",
+      "style": [
+        "anime",
+        "painting"
+      ],
+      "colors": [
+        "blue",
+        "pink",
+        "white",
+        "green"
+      ],
+      "tags": [
+        "kame-house",
+        "island",
+        "ocean",
+        "scenery"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 299627,
+      "md5": "18f8c92432f8b0f20f204541b9736b7e",
+      "search_text": "master roshi kame house tropical beach master roshi roshi kame sennin muten roshi base db dragon ball classic anime painting blue pink white green kame-house island ocean scenery"
+    },
+    {
+      "id": "dbw-374",
+      "title": "Future Trunks Sword Ruined City Sunset",
+      "filename": "374-future-trunks-sword-ruined-city-sunset.jpg",
+      "path": "wallpapers/374-future-trunks-sword-ruined-city-sunset.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/374-future-trunks-sword-ruined-city-sunset.jpg",
+      "original_filename": "HadgKWgW4AAbW46.jpg",
+      "characters": [
+        "future-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "orange",
+        "gray",
+        "purple"
+      ],
+      "tags": [
+        "sword",
+        "sunset",
+        "ruins",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 322334,
+      "md5": "e58b6ed390d6fc1010aa52321df442ba",
+      "search_text": "future trunks sword ruined city sunset future trunks trunks base dbz dragon ball z anime fanart blue orange gray purple sword sunset ruins portrait"
+    },
+    {
+      "id": "dbw-375",
+      "title": "Raditz Golden Wheat Field Space Pod",
+      "filename": "375-raditz-golden-wheat-field-space-pod.jpg",
+      "path": "wallpapers/375-raditz-golden-wheat-field-space-pod.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/375-raditz-golden-wheat-field-space-pod.jpg",
+      "original_filename": "HadgKWhXkAAtsJw.jpg",
+      "characters": [
+        "raditz"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "black",
+        "blue"
+      ],
+      "tags": [
+        "scouter",
+        "space-pod",
+        "saiyan",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 421457,
+      "md5": "bc433a316f8e3fc63313e4d5104f99ad",
+      "search_text": "raditz golden wheat field space pod raditz base dbz dragon ball z anime fanart gold orange black blue scouter space-pod saiyan portrait"
+    },
+    {
+      "id": "dbw-376",
+      "title": "Kid Trunks Green Gi Grassy Plains",
+      "filename": "376-kid-trunks-green-gi-grassy-plains.jpg",
+      "path": "wallpapers/376-kid-trunks-green-gi-grassy-plains.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/376-kid-trunks-green-gi-grassy-plains.jpg",
+      "original_filename": "HadgKWiWoAAHQwO.jpg",
+      "characters": [
+        "kid-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "blue",
+        "white",
+        "purple"
+      ],
+      "tags": [
+        "plains",
+        "sky",
+        "full-body",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 326516,
+      "md5": "ccd2dffed733d37bc205564f9f0fa0ca",
+      "search_text": "kid trunks green gi grassy plains kid trunks trunks present trunks kid child dbz dragon ball z anime fanart green blue white purple plains sky full-body portrait"
+    },
+    {
+      "id": "dbw-377",
+      "title": "Gohan SSJ2 Golden Aura Lightning Storm",
+      "filename": "377-gohan-ssj2-golden-aura-lightning-storm.jpg",
+      "path": "wallpapers/377-gohan-ssj2-golden-aura-lightning-storm.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/377-gohan-ssj2-golden-aura-lightning-storm.jpg",
+      "original_filename": "HadgKWiXoAAmoqq.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "dark",
+        "yellow"
+      ],
+      "tags": [
+        "lightning",
+        "aura",
+        "cell-games",
+        "power-up"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 386858,
+      "md5": "276ae136a82a533d3a76c2661a16e7e9",
+      "search_text": "gohan ssj2 golden aura lightning storm gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z anime fanart gold purple dark yellow lightning aura cell-games power-up"
+    },
+    {
+      "id": "dbw-378",
+      "title": "Goku SSJ Golden Aura Blue Sky",
+      "filename": "378-goku-ssj-golden-aura-blue-sky.jpg",
+      "path": "wallpapers/378-goku-ssj-golden-aura-blue-sky.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/378-goku-ssj-golden-aura-blue-sky.jpg",
+      "original_filename": "HadgKWjXYAARjAq.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "blue",
+        "white"
+      ],
+      "tags": [
+        "aura",
+        "sky",
+        "saiyan",
+        "power-up"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 292934,
+      "md5": "47e5ed74ef9fadff69cc992faca411ba",
+      "search_text": "goku ssj golden aura blue sky goku son goku kakarot kakarotto ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z anime fanart gold orange blue white aura sky saiyan power-up"
+    },
+    {
+      "id": "dbw-379",
+      "title": "Kid Goku Flying Nimbus Cloud Sky",
+      "filename": "379-kid-goku-flying-nimbus-cloud-sky.jpg",
+      "path": "wallpapers/379-kid-goku-flying-nimbus-cloud-sky.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/379-kid-goku-flying-nimbus-cloud-sky.jpg",
+      "original_filename": "HadgKWlW0AAQwXR.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "db",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "orange",
+        "gold",
+        "white"
+      ],
+      "tags": [
+        "nimbus",
+        "clouds",
+        "classic",
+        "cheerful"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 227377,
+      "md5": "c42ea6ecd4d6589bc56be2823651208b",
+      "search_text": "kid goku flying nimbus cloud sky goku son goku kakarot kakarotto kid child db dragon ball classic anime fanart blue orange gold white nimbus clouds cheerful"
+    },
+    {
+      "id": "dbw-380",
+      "title": "Goku Black Rose Ki Blade Crimson Storm",
+      "filename": "380-goku-black-rose-ki-blade-crimson-storm.jpg",
+      "path": "wallpapers/380-goku-black-rose-ki-blade-crimson-storm.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/380-goku-black-rose-ki-blade-crimson-storm.jpg",
+      "original_filename": "HadgKWlWwAAiUI4.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "black",
+        "dark"
+      ],
+      "tags": [
+        "ki-blade",
+        "storm",
+        "villain",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 302151,
+      "md5": "a2d06e963392a9d710fe575763111c1a",
+      "search_text": "goku black rose ki blade crimson storm goku black black goku rose ssj rose super saiyan rose dbs dragon ball super anime fanart pink red black dark ki-blade storm villain action"
+    },
+    {
+      "id": "dbw-381",
+      "title": "Vegeta SSB Cliff Arms Crossed",
+      "filename": "381-vegeta-ssb-cliff-arms-crossed.jpg",
+      "path": "wallpapers/381-vegeta-ssb-cliff-arms-crossed.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/381-vegeta-ssb-cliff-arms-crossed.jpg",
+      "original_filename": "HadgKWmXYAALwvl.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "white"
+      ],
+      "tags": [
+        "aura",
+        "cliff",
+        "saiyan",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 280463,
+      "md5": "2747c4104624322c0dc1ed84b8d52258",
+      "search_text": "vegeta ssb cliff arms crossed vegeta prince vegeta bejita ssb ssgss super saiyan blue blue dbs dragon ball super anime fanart cyan white aura cliff saiyan portrait"
+    },
+    {
+      "id": "dbw-382",
+      "title": "Kid Buu Pink Aura Rocky Wasteland",
+      "filename": "382-kid-buu-pink-aura-rocky-wasteland.jpg",
+      "path": "wallpapers/382-kid-buu-pink-aura-rocky-wasteland.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/382-kid-buu-pink-aura-rocky-wasteland.jpg",
+      "original_filename": "HadgKXMXMAA_uTE.jpg",
+      "characters": [
+        "kid-buu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "white",
+        "purple",
+        "green"
+      ],
+      "tags": [
+        "aura",
+        "wasteland",
+        "villain",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 352948,
+      "md5": "f401da71b2ca72101310dc35fee83252",
+      "search_text": "kid buu pink aura rocky wasteland kid buu buu pure buu base dbz dragon ball z anime fanart pink white purple green aura wasteland villain action"
+    },
+    {
+      "id": "dbw-383",
+      "title": "Krillin Destructo Disc Sunset Canyon",
+      "filename": "383-krillin-destructo-disc-sunset-canyon.jpg",
+      "path": "wallpapers/383-krillin-destructo-disc-sunset-canyon.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/383-krillin-destructo-disc-sunset-canyon.jpg",
+      "original_filename": "HadgKZcWMAAavm3.jpg",
+      "characters": [
+        "krillin"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "gold",
+        "yellow",
+        "blue"
+      ],
+      "tags": [
+        "destructo-disc",
+        "kienzan",
+        "sunset",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 262911,
+      "md5": "8120c9e71a218a916fbad1037eb33cac",
+      "search_text": "krillin destructo disc sunset canyon krillin base dbz dragon ball z anime fanart orange gold yellow blue destructo-disc kienzan sunset action"
+    },
+    {
+      "id": "dbw-384",
+      "title": "Beerus Floating Galaxy Purple Sphere",
+      "filename": "384-beerus-floating-galaxy-purple-sphere.jpg",
+      "path": "wallpapers/384-beerus-floating-galaxy-purple-sphere.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/384-beerus-floating-galaxy-purple-sphere.jpg",
+      "original_filename": "HadgKZWWQAArIy8.jpg",
+      "characters": [
+        "beerus"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "dark",
+        "gold"
+      ],
+      "tags": [
+        "galaxy",
+        "space",
+        "hakai",
+        "god-of-destruction"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 232494,
+      "md5": "a9295ea16313c7768dfd2749737edfe8",
+      "search_text": "beerus floating galaxy purple sphere beerus base dbs dragon ball super anime fanart purple blue dark gold galaxy space hakai god-of-destruction"
+    },
+    {
+      "id": "dbw-385",
+      "title": "Piccolo Meditating Waterfall Valley",
+      "filename": "385-piccolo-meditating-waterfall-valley.jpg",
+      "path": "wallpapers/385-piccolo-meditating-waterfall-valley.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/385-piccolo-meditating-waterfall-valley.jpg",
+      "original_filename": "HadgKZYWYAAFKjH.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "painting"
+      ],
+      "colors": [
+        "green",
+        "white",
+        "blue",
+        "purple"
+      ],
+      "tags": [
+        "meditation",
+        "waterfall",
+        "calm",
+        "nature"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 361660,
+      "md5": "bca6c090c5be6ecf1cf94e45e7966c69",
+      "search_text": "piccolo meditating waterfall valley piccolo base dbz dragon ball z anime painting green white blue purple meditation waterfall calm nature"
+    },
+    {
+      "id": "dbw-386",
+      "title": "Vegeta Sitting Blue Arch Minimalist",
+      "filename": "386-vegeta-sitting-blue-arch-minimalist.jpg",
+      "path": "wallpapers/386-vegeta-sitting-blue-arch-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/386-vegeta-sitting-blue-arch-minimalist.jpg",
+      "original_filename": "HaEDOrXaEAAPcmi.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "white",
+        "cyan"
+      ],
+      "tags": [
+        "minimalist",
+        "sitting",
+        "arch",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 126624,
+      "md5": "217e3324dc8081430011f2eff7242fbd",
+      "search_text": "vegeta sitting blue arch minimalist vegeta prince vegeta bejita base dbz dragon ball z minimalist anime fanart blue white cyan sitting arch clean"
+    },
+    {
+      "id": "dbw-387",
+      "title": "Goku Sitting Red Arch Minimalist",
+      "filename": "387-goku-sitting-red-arch-minimalist.jpg",
+      "path": "wallpapers/387-goku-sitting-red-arch-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/387-goku-sitting-red-arch-minimalist.jpg",
+      "original_filename": "HaEDOrXbsAAqCQm.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "orange",
+        "white",
+        "blue"
+      ],
+      "tags": [
+        "minimalist",
+        "sitting",
+        "arch",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 160627,
+      "md5": "9f7b324b9f2cc436403484ff7f3669ee",
+      "search_text": "goku sitting red arch minimalist goku son goku kakarot kakarotto base dbz dragon ball z minimalist anime fanart red orange white blue sitting arch clean"
+    },
+    {
+      "id": "dbw-388",
+      "title": "Gohan SSJ2 Sitting Yellow Arch Minimalist",
+      "filename": "388-gohan-ssj2-sitting-yellow-arch-minimalist.jpg",
+      "path": "wallpapers/388-gohan-ssj2-sitting-yellow-arch-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/388-gohan-ssj2-sitting-yellow-arch-minimalist.jpg",
+      "original_filename": "HaEDOuCaMAAxG_Q.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "yellow",
+        "gold",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "minimalist",
+        "sitting",
+        "arch",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 138697,
+      "md5": "42fe1b8585bbc71dd44aa7cd48ffabde",
+      "search_text": "gohan ssj2 sitting yellow arch minimalist gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z minimalist anime fanart yellow gold purple white sitting arch clean"
+    },
+    {
+      "id": "dbw-389",
+      "title": "Piccolo Sitting Green Arch Minimalist",
+      "filename": "389-piccolo-sitting-green-arch-minimalist.jpg",
+      "path": "wallpapers/389-piccolo-sitting-green-arch-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/389-piccolo-sitting-green-arch-minimalist.jpg",
+      "original_filename": "HaEDOuGboAAu8Nd.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "minimalist",
+        "sitting",
+        "arch",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 162952,
+      "md5": "1e0cca48ad6e962f229fcdd6cbed3bc3",
+      "search_text": "piccolo sitting green arch minimalist piccolo base dbz dragon ball z minimalist anime fanart green purple white sitting arch clean"
+    },
+    {
+      "id": "dbw-390",
+      "title": "Vegito SSJ and Super Buu Split Eyes",
+      "filename": "390-vegito-ssj-and-super-buu-split-eyes.jpg",
+      "path": "wallpapers/390-vegito-ssj-and-super-buu-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/390-vegito-ssj-and-super-buu-split-eyes.jpg",
+      "original_filename": "HaJFfEjXsAAoJAm.jpg",
+      "characters": [
+        "vegito",
+        "super-buu"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "fusion"
+      ],
+      "series": "dbz",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "pink",
+        "blue"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 278214,
+      "md5": "74aa24edb30212110928420d35426e72",
+      "search_text": "vegito ssj and super buu split eyes vegito vegetto vegeto super buu buu ssj super saiyan super saiyan 1 ssj1 ss1 fusion dbz dragon ball z manga comic fanart gold pink blue eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-391",
+      "title": "Gogeta SSB and SSJ Split Eyes",
+      "filename": "391-gogeta-ssb-and-ssj-split-eyes.jpg",
+      "path": "wallpapers/391-gogeta-ssb-and-ssj-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/391-gogeta-ssb-and-ssj-split-eyes.jpg",
+      "original_filename": "HaJFfEkWMAAQ2E4.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "ssj",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "gold",
+        "blue",
+        "orange"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "fusion",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 344524,
+      "md5": "612db49d43d83b36e538ec9d50f8e772",
+      "search_text": "gogeta ssb and ssj split eyes gogeta gogetta ssb ssgss super saiyan blue blue ssj super saiyan super saiyan 1 ssj1 ss1 fusion movie movies film manga comic fanart cyan gold orange eyes split close-up"
+    },
+    {
+      "id": "dbw-392",
+      "title": "Piccolo and Super 17 Split Eyes",
+      "filename": "392-piccolo-and-super-17-split-eyes.jpg",
+      "path": "wallpapers/392-piccolo-and-super-17-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/392-piccolo-and-super-17-split-eyes.jpg",
+      "original_filename": "HaJFfEkXIAAE3k1.jpg",
+      "characters": [
+        "piccolo",
+        "android-17"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "super-17"
+      ],
+      "series": "dbgt",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "blue"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 359226,
+      "md5": "ecd28749e25fdd19f95556a5f83b9107",
+      "search_text": "piccolo and super 17 split eyes piccolo android 17 c17 17 super 17 dbgt dragon ball gt gt manga comic fanart green black blue eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-393",
+      "title": "Gogeta SSJ and Janemba Split Eyes",
+      "filename": "393-gogeta-ssj-and-janemba-split-eyes.jpg",
+      "path": "wallpapers/393-gogeta-ssj-and-janemba-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/393-gogeta-ssj-and-janemba-split-eyes.jpg",
+      "original_filename": "HaJFfElWAAAmQTF.jpg",
+      "characters": [
+        "gogeta",
+        "janemba"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "purple",
+        "orange"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 266177,
+      "md5": "115338ff52d486f05b69d7a7ddcbbf56",
+      "search_text": "gogeta ssj and janemba split eyes gogeta gogetta janemba super janemba ssj super saiyan super saiyan 1 ssj1 ss1 fusion movie movies film manga comic fanart gold red purple orange eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-394",
+      "title": "Future Trunks SSJ and Goku Black Rose Split Eyes",
+      "filename": "394-future-trunks-ssj-and-goku-black-rose-split-eyes.jpg",
+      "path": "wallpapers/394-future-trunks-ssj-and-goku-black-rose-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/394-future-trunks-ssj-and-goku-black-rose-split-eyes.jpg",
+      "original_filename": "HaJFfElWsAAWSlE.jpg",
+      "characters": [
+        "future-trunks",
+        "goku-black"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "pink",
+        "cyan"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 424455,
+      "md5": "c65e4a28fc7ac79e56a6b31b308dcd80",
+      "search_text": "future trunks ssj and goku black rose split eyes future trunks trunks goku black black goku rose ssj super saiyan super saiyan 1 ssj1 ss1 ssj rose super saiyan rose dbs dragon ball super manga comic fanart gold pink cyan eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-395",
+      "title": "Majin Vegeta and Kid Buu Split Eyes",
+      "filename": "395-majin-vegeta-and-kid-buu-split-eyes.jpg",
+      "path": "wallpapers/395-majin-vegeta-and-kid-buu-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/395-majin-vegeta-and-kid-buu-split-eyes.jpg",
+      "original_filename": "HaJFfEoWgAAfjjs.jpg",
+      "characters": [
+        "vegeta",
+        "kid-buu"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "majin",
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "pink",
+        "black"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 328740,
+      "md5": "89a275d6c51efd46584f2a061a21bca5",
+      "search_text": "majin vegeta and kid buu split eyes vegeta prince vegeta bejita kid buu buu pure buu majin majin vegeta ssj2 super saiyan 2 ss2 dbz dragon ball z manga comic fanart gold pink black eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-396",
+      "title": "Gohan SSJ2 and Perfect Cell Split Eyes",
+      "filename": "396-gohan-ssj2-and-perfect-cell-split-eyes.jpg",
+      "path": "wallpapers/396-gohan-ssj2-and-perfect-cell-split-eyes.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/396-gohan-ssj2-and-perfect-cell-split-eyes.jpg",
+      "original_filename": "HaJFfEqXgAAdc96.jpg",
+      "characters": [
+        "gohan",
+        "cell"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj2",
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "manga",
+        "comic",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "green",
+        "purple"
+      ],
+      "tags": [
+        "eyes",
+        "split",
+        "rivalry",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 946,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 331490,
+      "md5": "87e59f6aa1775a759eb7134c9df40f2d",
+      "search_text": "gohan ssj2 and perfect cell split eyes gohan son gohan cell ssj2 super saiyan 2 ss2 perfect perfect cell dbz dragon ball z manga comic fanart gold green purple eyes split rivalry duo"
+    },
+    {
+      "id": "dbw-397",
+      "title": "Kid Gohan Facing Perfect Cell Minimalist",
+      "filename": "397-kid-gohan-facing-perfect-cell-minimalist.jpg",
+      "path": "wallpapers/397-kid-gohan-facing-perfect-cell-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/397-kid-gohan-facing-perfect-cell-minimalist.jpg",
+      "original_filename": "HaTeAL5aIAAKIVB.jpg",
+      "characters": [
+        "gohan",
+        "cell"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "kid",
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "poster",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "gray"
+      ],
+      "tags": [
+        "minimalist",
+        "scale",
+        "duo",
+        "standoff"
+      ],
+      "orientation": "portrait",
+      "width": 943,
+      "height": 2048,
+      "aspect": 0.46,
+      "bytes": 207272,
+      "md5": "1bc9fcfd529cdfd222d998a1bd6a987e",
+      "search_text": "kid gohan facing perfect cell minimalist gohan son gohan cell kid child perfect perfect cell dbz dragon ball z minimalist poster fanart green purple gray scale duo standoff"
+    },
+    {
+      "id": "dbw-398",
+      "title": "Krillin Facing Great Ape Vegeta Minimalist",
+      "filename": "398-krillin-facing-great-ape-vegeta-minimalist.jpg",
+      "path": "wallpapers/398-krillin-facing-great-ape-vegeta-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/398-krillin-facing-great-ape-vegeta-minimalist.jpg",
+      "original_filename": "HaTeAL6awAE3Eii.jpg",
+      "characters": [
+        "krillin",
+        "vegeta"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "great-ape"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "poster",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "blue",
+        "dark"
+      ],
+      "tags": [
+        "minimalist",
+        "scale",
+        "duo",
+        "oozaru"
+      ],
+      "orientation": "portrait",
+      "width": 943,
+      "height": 2048,
+      "aspect": 0.46,
+      "bytes": 236691,
+      "md5": "30e113f4b9d35e809b5a3b58601297ca",
+      "search_text": "krillin facing great ape vegeta minimalist krillin vegeta prince vegeta bejita great ape oozaru dbz dragon ball z minimalist poster fanart orange blue dark scale duo"
+    },
+    {
+      "id": "dbw-399",
+      "title": "Kid Goku Facing Shenron Minimalist",
+      "filename": "399-kid-goku-facing-shenron-minimalist.jpg",
+      "path": "wallpapers/399-kid-goku-facing-shenron-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/399-kid-goku-facing-shenron-minimalist.jpg",
+      "original_filename": "HaTeAL9a0AAf-J3.jpg",
+      "characters": [
+        "goku",
+        "shenron"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "db",
+      "style": [
+        "minimalist",
+        "poster",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "orange",
+        "gold",
+        "white"
+      ],
+      "tags": [
+        "minimalist",
+        "scale",
+        "duo",
+        "dragon"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 286363,
+      "md5": "0f6be9d77d02f2727f02fc6ea0daf3af",
+      "search_text": "kid goku facing shenron minimalist goku son goku kakarot kakarotto shenron shenlong eternal dragon kid child db dragon ball classic minimalist poster fanart green orange gold white scale duo dragon"
+    },
+    {
+      "id": "dbw-400",
+      "title": "Future Trunks and Time Machine Minimalist",
+      "filename": "400-future-trunks-and-time-machine-minimalist.jpg",
+      "path": "wallpapers/400-future-trunks-and-time-machine-minimalist.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/400-future-trunks-and-time-machine-minimalist.jpg",
+      "original_filename": "HaTeAMAagAA55Sn.jpg",
+      "characters": [
+        "future-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "poster",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "yellow",
+        "gray"
+      ],
+      "tags": [
+        "minimalist",
+        "time-machine",
+        "capsule-corp",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 228605,
+      "md5": "0ea1893aa1d181bf3f71e85d72ad8aff",
+      "search_text": "future trunks and time machine minimalist future trunks trunks base dbz dragon ball z minimalist poster fanart blue yellow gray time-machine capsule-corp clean"
+    },
+    {
+      "id": "dbw-401",
+      "title": "Santa Kid Goku Nimbus Full Moon Ukiyo-e",
+      "filename": "401-santa-kid-goku-nimbus-full-moon-ukiyo-e.jpg",
+      "path": "wallpapers/401-santa-kid-goku-nimbus-full-moon-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/401-santa-kid-goku-nimbus-full-moon-ukiyo-e.jpg",
+      "original_filename": "HaVlGMPWcAAaK25.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "db",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "blue",
+        "white"
+      ],
+      "tags": [
+        "christmas",
+        "santa",
+        "ukiyo-e",
+        "nimbus"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2797863,
+      "md5": "26331b75977a1c13749ae4d132e74fe9",
+      "search_text": "santa kid goku nimbus full moon ukiyo-e goku son goku kakarot kakarotto kid child db dragon ball classic painting retro fanart red gold blue white christmas santa ukiyo-e nimbus"
+    },
+    {
+      "id": "dbw-402",
+      "title": "Santa Kid Goku Nimbus Golden Moon Night",
+      "filename": "402-santa-kid-goku-nimbus-golden-moon-night.jpg",
+      "path": "wallpapers/402-santa-kid-goku-nimbus-golden-moon-night.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/402-santa-kid-goku-nimbus-golden-moon-night.jpg",
+      "original_filename": "HaVlGMQXsAAkm05.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "db",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "dark",
+        "white"
+      ],
+      "tags": [
+        "christmas",
+        "santa",
+        "ukiyo-e",
+        "night"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2929959,
+      "md5": "e84e15075ff2015b32c8ba2c54be166e",
+      "search_text": "santa kid goku nimbus golden moon night goku son goku kakarot kakarotto kid child db dragon ball classic painting retro fanart red gold dark white christmas santa ukiyo-e night"
+    },
+    {
+      "id": "dbw-403",
+      "title": "Santa Kid Goku Standing Snow Ukiyo-e",
+      "filename": "403-santa-kid-goku-standing-snow-ukiyo-e.jpg",
+      "path": "wallpapers/403-santa-kid-goku-standing-snow-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/403-santa-kid-goku-standing-snow-ukiyo-e.jpg",
+      "original_filename": "HaVlGMQXUAIK2ya.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "kid"
+      ],
+      "series": "db",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "white",
+        "dark"
+      ],
+      "tags": [
+        "christmas",
+        "santa",
+        "ukiyo-e",
+        "winter"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 3209664,
+      "md5": "d968cee2ce0d7a2a7988d3dc24ce8ec8",
+      "search_text": "santa kid goku standing snow ukiyo-e goku son goku kakarot kakarotto kid child db dragon ball classic painting retro fanart red blue white dark christmas santa ukiyo-e winter"
+    },
+    {
+      "id": "dbw-404",
+      "title": "Goku and Kid Gohan Christmas Tree Ukiyo-e",
+      "filename": "404-goku-and-kid-gohan-christmas-tree-ukiyo-e.jpg",
+      "path": "wallpapers/404-goku-and-kid-gohan-christmas-tree-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/404-goku-and-kid-gohan-christmas-tree-ukiyo-e.jpg",
+      "original_filename": "HaVlGMSWgAArZo4.jpg",
+      "characters": [
+        "goku",
+        "gohan",
+        "dragon-balls"
+      ],
+      "character_count": 3,
+      "is_group": true,
+      "forms": [
+        "kid"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "red",
+        "green",
+        "gold"
+      ],
+      "tags": [
+        "christmas",
+        "ukiyo-e",
+        "duo",
+        "holiday",
+        "group"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2900375,
+      "md5": "13745c0250e3e8c28a16f1058669e53c",
+      "search_text": "goku and kid gohan christmas tree ukiyo-e goku son goku kakarot kakarotto gohan son gohan dragon balls dragon ball four star ball dragon radar kid child dbz dragon ball z painting retro fanart orange red green gold christmas ukiyo-e duo holiday group"
+    },
+    {
+      "id": "dbw-405",
+      "title": "Santa Master Roshi and Z Fighters Snow Ukiyo-e",
+      "filename": "405-santa-master-roshi-and-z-fighters-snow-ukiyo-e.jpg",
+      "path": "wallpapers/405-santa-master-roshi-and-z-fighters-snow-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/405-santa-master-roshi-and-z-fighters-snow-ukiyo-e.jpg",
+      "original_filename": "HaVlGMSWIAAPaVj.jpg",
+      "characters": [
+        "master-roshi",
+        "goku",
+        "gohan",
+        "goten",
+        "vegeta",
+        "kid-trunks",
+        "piccolo",
+        "krillin",
+        "bulma",
+        "chi-chi"
+      ],
+      "character_count": 10,
+      "is_group": true,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "green",
+        "dark",
+        "white"
+      ],
+      "tags": [
+        "christmas",
+        "santa",
+        "ukiyo-e",
+        "group"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2763819,
+      "md5": "6338093287e5d426a3b423404246a894",
+      "search_text": "santa master roshi and z fighters snow ukiyo-e master roshi roshi kame sennin muten roshi goku son goku kakarot kakarotto gohan son gohan goten son goten vegeta prince vegeta bejita kid trunks trunks present trunks piccolo krillin bulma chi chi chi-chi chichi base dbz dragon ball z painting retro fanart red green dark white christmas santa ukiyo-e group"
+    },
+    {
+      "id": "dbw-406",
+      "title": "Goku MUI vs Moro Fist Clash AMOLED",
+      "filename": "406-goku-mui-vs-moro-fist-clash-amoled.jpg",
+      "path": "wallpapers/406-goku-mui-vs-moro-fist-clash-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/406-goku-mui-vs-moro-fist-clash-amoled.jpg",
+      "original_filename": "HX5KUZSXcAAARWz.jpg",
+      "characters": [
+        "goku",
+        "moro"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "mui"
+      ],
+      "series": "manga",
+      "style": [
+        "amoled",
+        "sketch",
+        "minimalist"
+      ],
+      "colors": [
+        "black",
+        "white",
+        "gray"
+      ],
+      "tags": [
+        "amoled",
+        "clash",
+        "monochrome",
+        "duo"
+      ],
+      "orientation": "portrait",
+      "width": 2102,
+      "height": 4096,
+      "aspect": 0.513,
+      "bytes": 415873,
+      "md5": "eeb4b2a940820732aee0b4402d751b76",
+      "search_text": "goku mui vs moro fist clash amoled goku son goku kakarot kakarotto moro mui ultra instinct mastered ultra instinct ui manga amoled sketch minimalist black white gray clash monochrome duo"
+    },
+    {
+      "id": "dbw-407",
+      "title": "Goku Base White Smoke Aura AMOLED",
+      "filename": "407-goku-base-white-smoke-aura-amoled.jpg",
+      "path": "wallpapers/407-goku-base-white-smoke-aura-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/407-goku-base-white-smoke-aura-amoled.jpg",
+      "original_filename": "HYd3bobbEAIi8RS.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "black",
+        "white",
+        "orange"
+      ],
+      "tags": [
+        "amoled",
+        "smoke",
+        "aura",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 935,
+      "height": 1683,
+      "aspect": 0.556,
+      "bytes": 275798,
+      "md5": "ad153ac334642c425aad241d4f29f708",
+      "search_text": "goku base white smoke aura amoled goku son goku kakarot kakarotto base dbz dragon ball z amoled manga fanart black white orange smoke aura portrait"
+    },
+    {
+      "id": "dbw-408",
+      "title": "Broly Z LSSJ Green Smoke Aura AMOLED",
+      "filename": "408-broly-z-lssj-green-smoke-aura-amoled.jpg",
+      "path": "wallpapers/408-broly-z-lssj-green-smoke-aura-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/408-broly-z-lssj-green-smoke-aura-amoled.jpg",
+      "original_filename": "HYd3caXbQAAcVvC.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "black",
+        "green",
+        "purple"
+      ],
+      "tags": [
+        "amoled",
+        "smoke",
+        "aura",
+        "saiyan"
+      ],
+      "orientation": "portrait",
+      "width": 934,
+      "height": 1683,
+      "aspect": 0.555,
+      "bytes": 319650,
+      "md5": "95a861ad3bfab5a6cb2c4d8aa1faa57c",
+      "search_text": "broly z lssj green smoke aura amoled broly legendary ssj lssj legendary super saiyan full power ssj movie movies film amoled manga fanart black green purple smoke aura saiyan"
+    },
+    {
+      "id": "dbw-409",
+      "title": "Vegeta Base White Smoke Aura AMOLED",
+      "filename": "409-vegeta-base-white-smoke-aura-amoled.jpg",
+      "path": "wallpapers/409-vegeta-base-white-smoke-aura-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/409-vegeta-base-white-smoke-aura-amoled.jpg",
+      "original_filename": "HYd3dAubEAEWg0i.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "black",
+        "white",
+        "blue"
+      ],
+      "tags": [
+        "amoled",
+        "smoke",
+        "aura",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 935,
+      "height": 1683,
+      "aspect": 0.556,
+      "bytes": 242581,
+      "md5": "d2f9f5d60ae16e5c43d0490509c891bc",
+      "search_text": "vegeta base white smoke aura amoled vegeta prince vegeta bejita base dbz dragon ball z amoled manga fanart black white blue smoke aura portrait"
+    },
+    {
+      "id": "dbw-410",
+      "title": "Ultimate Gohan Purple Smoke Aura AMOLED",
+      "filename": "410-ultimate-gohan-purple-smoke-aura-amoled.jpg",
+      "path": "wallpapers/410-ultimate-gohan-purple-smoke-aura-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/410-ultimate-gohan-purple-smoke-aura-amoled.jpg",
+      "original_filename": "HYd3dgbbAAA002P.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ultimate"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "black",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "smoke",
+        "aura",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 934,
+      "height": 1684,
+      "aspect": 0.555,
+      "bytes": 240668,
+      "md5": "15cbb7b7a5a934526750b3cc4b243b0d",
+      "search_text": "ultimate gohan purple smoke aura amoled gohan son gohan ultimate mystic dbz dragon ball z amoled manga fanart black purple white smoke aura portrait"
+    },
+    {
+      "id": "dbw-411",
+      "title": "Broly Z LSSJ Roaring Green Monochrome",
+      "filename": "411-broly-z-lssj-roaring-green-monochrome.jpg",
+      "path": "wallpapers/411-broly-z-lssj-roaring-green-monochrome.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/411-broly-z-lssj-roaring-green-monochrome.jpg",
+      "original_filename": "HYDn8_tbMAArI4Y.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black"
+      ],
+      "tags": [
+        "monochrome",
+        "roar",
+        "saiyan",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 263080,
+      "md5": "bc3b37f28a2665207e9a2c2a623be321",
+      "search_text": "broly z lssj roaring green monochrome broly legendary ssj lssj legendary super saiyan full power ssj movie movies film minimalist manga fanart green black monochrome roar saiyan clean"
+    },
+    {
+      "id": "dbw-412",
+      "title": "Goku Black Rose Pink Red Monochrome",
+      "filename": "412-goku-black-rose-pink-red-monochrome.jpg",
+      "path": "wallpapers/412-goku-black-rose-pink-red-monochrome.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/412-goku-black-rose-pink-red-monochrome.jpg",
+      "original_filename": "HYDn8aabkAASM41.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "black"
+      ],
+      "tags": [
+        "monochrome",
+        "villain",
+        "portrait",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 179523,
+      "md5": "024971b391c0d40bc5fe6aea65e718be",
+      "search_text": "goku black rose pink red monochrome goku black black goku rose ssj rose super saiyan rose dbs dragon ball super minimalist manga fanart pink red black monochrome villain portrait clean"
+    },
+    {
+      "id": "dbw-413",
+      "title": "Android 17 Purple Monochrome Portrait",
+      "filename": "413-android-17-purple-monochrome-portrait.jpg",
+      "path": "wallpapers/413-android-17-purple-monochrome-portrait.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/413-android-17-purple-monochrome-portrait.jpg",
+      "original_filename": "HYDn9dgbAAAqcPA.jpg",
+      "characters": [
+        "android-17"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "monochrome",
+        "profile",
+        "clean",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 175116,
+      "md5": "64db02b45c5374985a382121a7a9ae62",
+      "search_text": "android 17 purple monochrome portrait android 17 c17 17 super 17 base dbz dragon ball z minimalist manga fanart purple black white monochrome profile clean portrait"
+    },
+    {
+      "id": "dbw-414",
+      "title": "Frieza Final Form Purple Monochrome",
+      "filename": "414-frieza-final-form-purple-monochrome.jpg",
+      "path": "wallpapers/414-frieza-final-form-purple-monochrome.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/414-frieza-final-form-purple-monochrome.jpg",
+      "original_filename": "HYDnYWnbMAA_FzS.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black"
+      ],
+      "tags": [
+        "monochrome",
+        "villain",
+        "clean",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 193653,
+      "md5": "adf927eaeebeb84544985bad6d4c6a0a",
+      "search_text": "frieza final form purple monochrome frieza freeza final form golden dbz dragon ball z minimalist manga fanart purple black monochrome villain clean portrait"
+    },
+    {
+      "id": "dbw-415",
+      "title": "Vegeta SSJ Royal Blue Monochrome",
+      "filename": "415-vegeta-ssj-royal-blue-monochrome.jpg",
+      "path": "wallpapers/415-vegeta-ssj-royal-blue-monochrome.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/415-vegeta-ssj-royal-blue-monochrome.jpg",
+      "original_filename": "HYDnYyjawAAYj-x.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "monochrome",
+        "profile",
+        "saiyan",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 143865,
+      "md5": "7d2a6282057b1901409b0ede681bf6f3",
+      "search_text": "vegeta ssj royal blue monochrome vegeta prince vegeta bejita ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z minimalist manga fanart blue black white monochrome profile saiyan clean"
+    },
+    {
+      "id": "dbw-416",
+      "title": "Perfect Cell Olive Green Monochrome",
+      "filename": "416-perfect-cell-olive-green-monochrome.jpg",
+      "path": "wallpapers/416-perfect-cell-olive-green-monochrome.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/416-perfect-cell-olive-green-monochrome.jpg",
+      "original_filename": "HYDnZ0uaQAAcw1r.jpg",
+      "characters": [
+        "cell"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "dark",
+        "black"
+      ],
+      "tags": [
+        "monochrome",
+        "villain",
+        "profile",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 180769,
+      "md5": "bab7b08342e91dc25af4da1ce07e5279",
+      "search_text": "perfect cell olive green monochrome cell perfect perfect cell dbz dragon ball z minimalist manga fanart green dark black monochrome villain profile clean"
+    },
+    {
+      "id": "dbw-417",
+      "title": "Super Buu Pink Monochrome Portrait",
+      "filename": "417-super-buu-pink-monochrome-portrait.jpg",
+      "path": "wallpapers/417-super-buu-pink-monochrome-portrait.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/417-super-buu-pink-monochrome-portrait.jpg",
+      "original_filename": "HYDnZXwb0AASsee.jpg",
+      "characters": [
+        "super-buu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "manga",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "monochrome",
+        "villain",
+        "profile",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 947,
+      "height": 2048,
+      "aspect": 0.462,
+      "bytes": 185493,
+      "md5": "cc076e54a394d8f855e905502c81d3bb",
+      "search_text": "super buu pink monochrome portrait super buu buu base dbz dragon ball z minimalist manga fanart pink black white monochrome villain profile clean"
+    },
+    {
+      "id": "dbw-418",
+      "title": "Kid Buu Pink Torn Paper Eyes AMOLED",
+      "filename": "418-kid-buu-pink-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/418-kid-buu-pink-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/418-kid-buu-pink-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn-XgAAW5Rh.jpg",
+      "characters": [
+        "kid-buu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 714253,
+      "md5": "b1ccd9b11576313792a2ce6f12c53da1",
+      "search_text": "kid buu pink torn paper eyes amoled kid buu buu pure buu base dbz dragon ball z amoled anime fanart pink black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-419",
+      "title": "Gohan Beast Torn Paper Eyes AMOLED",
+      "filename": "419-gohan-beast-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/419-gohan-beast-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/419-gohan-beast-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn1W4AAyb2f.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "beast"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "silver",
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 562107,
+      "md5": "91bb12b6890441c45ff16169d9467024",
+      "search_text": "gohan beast torn paper eyes amoled gohan son gohan beast gohan beast movie movies film amoled anime fanart silver purple black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-420",
+      "title": "Vegeta Ultra Ego Torn Paper Eyes AMOLED",
+      "filename": "420-vegeta-ultra-ego-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/420-vegeta-ultra-ego-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/420-vegeta-ultra-ego-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn3WIAAwbWw.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ultra-ego"
+      ],
+      "series": "manga",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 861496,
+      "md5": "6ad4893b94a6688eff1892157fa8aea3",
+      "search_text": "vegeta ultra ego torn paper eyes amoled vegeta prince vegeta bejita ultra ego ue manga amoled anime fanart purple black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-421",
+      "title": "Orange Piccolo Torn Paper Eyes AMOLED",
+      "filename": "421-orange-piccolo-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/421-orange-piccolo-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/421-orange-piccolo-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn3XMAAJooX.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "orange"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "gold",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 571318,
+      "md5": "647ab915c2f452dbdec326726a75a963",
+      "search_text": "orange piccolo torn paper eyes amoled piccolo orange orange piccolo movie movies film amoled anime fanart gold black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-422",
+      "title": "Broly Super LSSJ Torn Paper Eyes AMOLED",
+      "filename": "422-broly-super-lssj-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/422-broly-super-lssj-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/422-broly-super-lssj-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn5XgAEudhK.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 617580,
+      "md5": "a9cb3849cb3f52f5e00556bf53ac7af6",
+      "search_text": "broly super lssj torn paper eyes amoled broly legendary ssj lssj legendary super saiyan full power ssj movie movies film amoled anime fanart green black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-423",
+      "title": "Goku SSB Torn Paper Eyes AMOLED",
+      "filename": "423-goku-ssb-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/423-goku-ssb-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/423-goku-ssb-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn6W4AAfS84.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 534110,
+      "md5": "af28084d6e2ad631596462ee40e17b2a",
+      "search_text": "goku ssb torn paper eyes amoled goku son goku kakarot kakarotto ssb ssgss super saiyan blue blue dbs dragon ball super amoled anime fanart cyan black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-424",
+      "title": "Goku SSJ Gold Torn Paper Eyes AMOLED",
+      "filename": "424-goku-ssj-gold-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/424-goku-ssj-gold-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/424-goku-ssj-gold-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn6XEAEwIdV.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 637140,
+      "md5": "be0bb776362683a0d793c04fb8081825",
+      "search_text": "goku ssj gold torn paper eyes amoled goku son goku kakarot kakarotto ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z amoled anime fanart gold yellow black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-425",
+      "title": "Android 17 Blue Torn Paper Eyes AMOLED",
+      "filename": "425-android-17-blue-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/425-android-17-blue-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/425-android-17-blue-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn8X0AAZXWR.jpg",
+      "characters": [
+        "android-17"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 670579,
+      "md5": "18df43827a27cd37a115c7e6bafdd6df",
+      "search_text": "android 17 blue torn paper eyes amoled android 17 c17 17 super 17 base dbs dragon ball super amoled anime fanart blue cyan black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-426",
+      "title": "Zamasu Green Smirk Torn Paper Eyes AMOLED",
+      "filename": "426-zamasu-green-smirk-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/426-zamasu-green-smirk-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/426-zamasu-green-smirk-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn9XUAAEeYU.jpg",
+      "characters": [
+        "zamasu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 422746,
+      "md5": "f444103df59b5b3cbf2015c3de8e22c2",
+      "search_text": "zamasu green smirk torn paper eyes amoled zamasu base dbs dragon ball super amoled anime fanart green purple black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-427",
+      "title": "Android 18 Blonde Torn Paper Eyes AMOLED",
+      "filename": "427-android-18-blonde-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/427-android-18-blonde-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/427-android-18-blonde-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOn9XUAE6Fye.jpg",
+      "characters": [
+        "android-18"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "cyan",
+        "black"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 820081,
+      "md5": "7ac3933e844028874f42dc8e885d5711",
+      "search_text": "android 18 blonde torn paper eyes amoled android 18 c18 18 lazuli base dbz dragon ball z amoled anime fanart gold yellow cyan black torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-428",
+      "title": "Goku SSJ4 Red Torn Paper Eyes AMOLED",
+      "filename": "428-goku-ssj4-red-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/428-goku-ssj4-red-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/428-goku-ssj4-red-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOnfW8AAw-yU.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj4"
+      ],
+      "series": "dbgt",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 482516,
+      "md5": "4ae2238dc57bad5c6485d576119368d4",
+      "search_text": "goku ssj4 red torn paper eyes amoled goku son goku kakarot kakarotto ssj4 super saiyan 4 ss4 dbgt dragon ball gt gt amoled anime fanart red black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-429",
+      "title": "Goku Black Rose Torn Paper Eyes AMOLED",
+      "filename": "429-goku-black-rose-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/429-goku-black-rose-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/429-goku-black-rose-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOniWwAAmVgE.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 424136,
+      "md5": "2b95e42eaa73aeb37b8eb88d3e2fdb1e",
+      "search_text": "goku black rose torn paper eyes amoled goku black black goku rose ssj rose super saiyan rose dbs dragon ball super amoled anime fanart pink black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-430",
+      "title": "Jiren Red Torn Paper Eyes AMOLED",
+      "filename": "430-jiren-red-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/430-jiren-red-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/430-jiren-red-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoEXEAAbvZc.jpg",
+      "characters": [
+        "jiren"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "full-power"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "white",
+        "gray"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 361163,
+      "md5": "9e50d467e896f3dcb83ce0cff61d7be1",
+      "search_text": "jiren red torn paper eyes amoled jiren full power dbs dragon ball super amoled anime fanart red black white gray torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-431",
+      "title": "Vegito SSB Torn Paper Eyes AMOLED",
+      "filename": "431-vegito-ssb-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/431-vegito-ssb-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/431-vegito-ssb-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoEXsAAzHDS.jpg",
+      "characters": [
+        "vegito"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 599948,
+      "md5": "d81b806165f5872e956d66cc13469600",
+      "search_text": "vegito ssb torn paper eyes amoled vegito vegetto vegeto ssb ssgss super saiyan blue blue fusion dbs dragon ball super amoled anime fanart cyan black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-432",
+      "title": "Perfect Cell Torn Paper Eyes AMOLED",
+      "filename": "432-perfect-cell-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/432-perfect-cell-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/432-perfect-cell-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoJXwAAIp-D.jpg",
+      "characters": [
+        "cell"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 581336,
+      "md5": "31e4e0cfd5d7c3a0833711a751c73e5d",
+      "search_text": "perfect cell torn paper eyes amoled cell perfect perfect cell dbz dragon ball z amoled anime fanart green purple black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-433",
+      "title": "Hit Purple Torn Paper Eyes AMOLED",
+      "filename": "433-hit-purple-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/433-hit-purple-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/433-hit-purple-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoKWMAAVpWM.jpg",
+      "characters": [
+        "hit"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 480119,
+      "md5": "a47f4df700462b55dd6c4f73b6e355ec",
+      "search_text": "hit purple torn paper eyes amoled hit base dbs dragon ball super amoled anime fanart purple black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-434",
+      "title": "Beerus Purple Torn Paper Eyes AMOLED",
+      "filename": "434-beerus-purple-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/434-beerus-purple-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/434-beerus-purple-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoNWAAAmQrf.jpg",
+      "characters": [
+        "beerus"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "gold",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 609202,
+      "md5": "7675e582937ae6abca45e1989a1d483b",
+      "search_text": "beerus purple torn paper eyes amoled beerus base dbs dragon ball super amoled anime fanart purple gold black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-435",
+      "title": "Gogeta SSB Torn Paper Eyes AMOLED",
+      "filename": "435-gogeta-ssb-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/435-gogeta-ssb-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/435-gogeta-ssb-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoOWsAAONTM.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 545689,
+      "md5": "bcb83bddf33dff1f4b12a6c62a5a3417",
+      "search_text": "gogeta ssb torn paper eyes amoled gogeta gogetta ssb ssgss super saiyan blue blue fusion movie movies film amoled anime fanart cyan black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-436",
+      "title": "Golden Frieza Torn Paper Eyes AMOLED",
+      "filename": "436-golden-frieza-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/436-golden-frieza-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/436-golden-frieza-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoRXIAA20jN.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 581575,
+      "md5": "9156c37d45437ca36e150a4ecd79646e",
+      "search_text": "golden frieza torn paper eyes amoled frieza freeza final form golden dbs dragon ball super amoled anime fanart gold yellow black white torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-437",
+      "title": "Whis Cyan Torn Paper Eyes AMOLED",
+      "filename": "437-whis-cyan-torn-paper-eyes-amoled.jpg",
+      "path": "wallpapers/437-whis-cyan-torn-paper-eyes-amoled.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/437-whis-cyan-torn-paper-eyes-amoled.jpg",
+      "original_filename": "HZcCOoZXIAAyPuM.jpg",
+      "characters": [
+        "whis"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "amoled",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "amoled",
+        "torn-paper",
+        "eyes",
+        "close-up"
+      ],
+      "orientation": "portrait",
+      "width": 2048,
+      "height": 4096,
+      "aspect": 0.5,
+      "bytes": 404688,
+      "md5": "eaada3102e8bf0aa7276f49c8f43e8fc",
+      "search_text": "whis cyan torn paper eyes amoled whis base dbs dragon ball super amoled anime fanart cyan blue white black torn-paper eyes close-up"
+    },
+    {
+      "id": "dbw-438",
+      "title": "Vegeta Base Blue Aura Rocky Canyon",
+      "filename": "438-vegeta-base-blue-aura-rocky-canyon.jpg",
+      "path": "wallpapers/438-vegeta-base-blue-aura-rocky-canyon.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/438-vegeta-base-blue-aura-rocky-canyon.jpg",
+      "original_filename": "HZcLQp0W0AAGrCk.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "white",
+        "orange"
+      ],
+      "tags": [
+        "aura",
+        "canyon",
+        "saiyan",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 412812,
+      "md5": "d778a191ef1ffb3d58ecaf5e662d3d92",
+      "search_text": "vegeta base blue aura rocky canyon vegeta prince vegeta bejita base dbz dragon ball z anime fanart blue white orange aura canyon saiyan full-body"
+    },
+    {
+      "id": "dbw-439",
+      "title": "Majin Buu Fat Pink Clouds Cheerful",
+      "filename": "439-majin-buu-fat-pink-clouds-cheerful.jpg",
+      "path": "wallpapers/439-majin-buu-fat-pink-clouds-cheerful.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/439-majin-buu-fat-pink-clouds-cheerful.jpg",
+      "original_filename": "HZcLQqCWIAAhMqv.jpg",
+      "characters": [
+        "majin-buu"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "purple",
+        "gold",
+        "white"
+      ],
+      "tags": [
+        "clouds",
+        "cheerful",
+        "full-body",
+        "sky"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 282066,
+      "md5": "e42dcfa6e7d0c1fb91df790d4dc7b41c",
+      "search_text": "majin buu fat pink clouds cheerful majin buu buu fat buu base dbz dragon ball z anime fanart pink purple gold white clouds cheerful full-body sky"
+    },
+    {
+      "id": "dbw-440",
+      "title": "Gohan SSJ2 Lightning Yellow Aura",
+      "filename": "440-gohan-ssj2-lightning-yellow-aura.jpg",
+      "path": "wallpapers/440-gohan-ssj2-lightning-yellow-aura.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/440-gohan-ssj2-lightning-yellow-aura.jpg",
+      "original_filename": "HZcLQqCXUAAdDnn.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "yellow",
+        "gold",
+        "purple",
+        "blue"
+      ],
+      "tags": [
+        "lightning",
+        "aura",
+        "cell-games",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 459519,
+      "md5": "4d46fc6aad4a567dc7e72eccfb5640f5",
+      "search_text": "gohan ssj2 lightning yellow aura gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z anime fanart yellow gold purple blue lightning aura cell-games full-body"
+    },
+    {
+      "id": "dbw-441",
+      "title": "Piccolo Meditating Stormy Green Sky",
+      "filename": "441-piccolo-meditating-stormy-green-sky.jpg",
+      "path": "wallpapers/441-piccolo-meditating-stormy-green-sky.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/441-piccolo-meditating-stormy-green-sky.jpg",
+      "original_filename": "HZcLQqCXwAAJ09H.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "meditation",
+        "cliff",
+        "aura",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 394490,
+      "md5": "e0167890441d0b9aa07a73b03b43bb00",
+      "search_text": "piccolo meditating stormy green sky piccolo base dbz dragon ball z anime fanart green purple white meditation cliff aura full-body"
+    },
+    {
+      "id": "dbw-442",
+      "title": "Future Trunks Sword Sunset Ruins",
+      "filename": "442-future-trunks-sword-sunset-ruins.jpg",
+      "path": "wallpapers/442-future-trunks-sword-sunset-ruins.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/442-future-trunks-sword-sunset-ruins.jpg",
+      "original_filename": "HZcLQqIWEAAGTRz.jpg",
+      "characters": [
+        "future-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "orange",
+        "blue",
+        "gray"
+      ],
+      "tags": [
+        "sword",
+        "ruins",
+        "sunset",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 428419,
+      "md5": "5d86596db10f8d15a0fc0845e99649b4",
+      "search_text": "future trunks sword sunset ruins future trunks trunks base dbz dragon ball z anime fanart purple orange blue gray sword ruins sunset full-body"
+    },
+    {
+      "id": "dbw-443",
+      "title": "Beerus Floating Twin Galaxies Space",
+      "filename": "443-beerus-floating-twin-galaxies-space.jpg",
+      "path": "wallpapers/443-beerus-floating-twin-galaxies-space.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/443-beerus-floating-twin-galaxies-space.jpg",
+      "original_filename": "HZcLQqNXwAAX4nB.jpg",
+      "characters": [
+        "beerus"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "gold",
+        "dark",
+        "blue"
+      ],
+      "tags": [
+        "galaxy",
+        "cosmos",
+        "space",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 391386,
+      "md5": "5450ff554ac859f415bcf60846267b58",
+      "search_text": "beerus floating twin galaxies space beerus base dbs dragon ball super anime fanart purple gold dark blue galaxy cosmos space full-body"
+    },
+    {
+      "id": "dbw-444",
+      "title": "Frieza Final Form Death Ball Nebula",
+      "filename": "444-frieza-final-form-death-ball-nebula.jpg",
+      "path": "wallpapers/444-frieza-final-form-death-ball-nebula.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/444-frieza-final-form-death-ball-nebula.jpg",
+      "original_filename": "HZcLQqPXIAAZpzg.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "white",
+        "purple",
+        "pink",
+        "dark"
+      ],
+      "tags": [
+        "death-ball",
+        "nebula",
+        "space",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 371291,
+      "md5": "8ce5abd87eddc9a9793bbbe17b1cca84",
+      "search_text": "frieza final form death ball nebula frieza freeza final form golden dbz dragon ball z anime fanart white purple pink dark death-ball nebula space villain"
+    },
+    {
+      "id": "dbw-445",
+      "title": "Goku Base Fiery Orange Aura Field",
+      "filename": "445-goku-base-fiery-orange-aura-field.jpg",
+      "path": "wallpapers/445-goku-base-fiery-orange-aura-field.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/445-goku-base-fiery-orange-aura-field.jpg",
+      "original_filename": "HZcLQqVWkAAFYC9.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "orange",
+        "gold",
+        "red"
+      ],
+      "tags": [
+        "aura",
+        "fire",
+        "power-up",
+        "full-body"
+      ],
+      "orientation": "portrait",
+      "width": 1152,
+      "height": 2048,
+      "aspect": 0.562,
+      "bytes": 447958,
+      "md5": "5ed006a256d4b48acf660ec91140b9d5",
+      "search_text": "goku base fiery orange aura field goku son goku kakarot kakarotto base dbz dragon ball z anime fanart orange gold red aura fire power-up full-body"
+    },
+    {
+      "id": "dbw-446",
+      "title": "Future Trunks Hope 1 Time Machine Dusk",
+      "filename": "446-future-trunks-hope-1-time-machine-dusk.jpg",
+      "path": "wallpapers/446-future-trunks-hope-1-time-machine-dusk.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/446-future-trunks-hope-1-time-machine-dusk.jpg",
+      "original_filename": "HZkTk1caUAApNch.jpg",
+      "characters": [
+        "future-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "yellow",
+        "purple",
+        "gray"
+      ],
+      "tags": [
+        "time-machine",
+        "hope",
+        "dusk",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 945,
+      "height": 2048,
+      "aspect": 0.461,
+      "bytes": 233133,
+      "md5": "5ba5a78f777c41f5f321246a7936ca37",
+      "search_text": "future trunks hope 1 time machine dusk future trunks trunks base dbz dragon ball z minimalist anime fanart blue yellow purple gray time-machine hope dusk clean"
+    },
+    {
+      "id": "dbw-447",
+      "title": "Vegeta Saiyan Saga Scouter Space Pod",
+      "filename": "447-vegeta-saiyan-saga-scouter-space-pod.jpg",
+      "path": "wallpapers/447-vegeta-saiyan-saga-scouter-space-pod.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/447-vegeta-saiyan-saga-scouter-space-pod.jpg",
+      "original_filename": "HZkTk1YawAA3_6C.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "white",
+        "blue",
+        "dark"
+      ],
+      "tags": [
+        "scouter",
+        "space-pod",
+        "saiyan",
+        "clean"
+      ],
+      "orientation": "portrait",
+      "width": 945,
+      "height": 2048,
+      "aspect": 0.461,
+      "bytes": 212599,
+      "md5": "3b1a28694999791368340f93d0860344",
+      "search_text": "vegeta saiyan saga scouter space pod vegeta prince vegeta bejita base dbz dragon ball z minimalist anime fanart red white blue dark scouter space-pod saiyan clean"
+    },
+    {
+      "id": "dbw-448",
+      "title": "Goku Looking Up at Shenron Sky",
+      "filename": "448-goku-looking-up-at-shenron-sky.jpg",
+      "path": "wallpapers/448-goku-looking-up-at-shenron-sky.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/448-goku-looking-up-at-shenron-sky.jpg",
+      "original_filename": "HZkTkxraAAA-etv.jpg",
+      "characters": [
+        "goku",
+        "shenron"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "orange",
+        "blue"
+      ],
+      "tags": [
+        "dragon",
+        "duo",
+        "sky",
+        "calm"
+      ],
+      "orientation": "portrait",
+      "width": 945,
+      "height": 2048,
+      "aspect": 0.461,
+      "bytes": 253727,
+      "md5": "419d2758e42091c33da743b2e8c7eec1",
+      "search_text": "goku looking up at shenron sky goku son goku kakarot kakarotto shenron shenlong eternal dragon base dbz dragon ball z minimalist anime fanart green orange blue dragon duo sky calm"
+    },
+    {
+      "id": "dbw-449",
+      "title": "Piccolo Looking Up at Kamis Lookout",
+      "filename": "449-piccolo-looking-up-at-kamis-lookout.jpg",
+      "path": "wallpapers/449-piccolo-looking-up-at-kamis-lookout.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/449-piccolo-looking-up-at-kamis-lookout.jpg",
+      "original_filename": "HZkTkxtboAAc0FA.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "minimalist",
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "blue",
+        "white",
+        "purple"
+      ],
+      "tags": [
+        "lookout",
+        "kami",
+        "sky",
+        "calm"
+      ],
+      "orientation": "portrait",
+      "width": 945,
+      "height": 2048,
+      "aspect": 0.461,
+      "bytes": 232618,
+      "md5": "85f032a2d98cb4d4a27c8f249a76d2e8",
+      "search_text": "piccolo looking up at kamis lookout piccolo base dbz dragon ball z minimalist anime fanart green blue white purple lookout kami sky calm"
+    },
+    {
+      "id": "dbw-450",
+      "title": "Golden Frieza Parchment Scroll Ukiyo-e",
+      "filename": "450-golden-frieza-parchment-scroll-ukiyo-e.jpg",
+      "path": "wallpapers/450-golden-frieza-parchment-scroll-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/450-golden-frieza-parchment-scroll-ukiyo-e.jpg",
+      "original_filename": "HZndPG-WgAAmGR-.jpg",
+      "characters": [
+        "frieza"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "final-form"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "white",
+        "dark",
+        "purple"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2255410,
+      "md5": "3556d6f89dd8933794e8a39569806d96",
+      "search_text": "golden frieza parchment scroll ukiyo-e frieza freeza final form golden dbs dragon ball super painting retro fanart gold white dark purple ukiyo-e parchment scroll villain"
+    },
+    {
+      "id": "dbw-451",
+      "title": "Android 17 Denim Jacket Parchment Ukiyo-e",
+      "filename": "451-android-17-denim-jacket-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/451-android-17-denim-jacket-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/451-android-17-denim-jacket-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG6W8AAb5G0.jpg",
+      "characters": [
+        "android-17"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "orange",
+        "white",
+        "gray"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2131031,
+      "md5": "a124fb26a741edf75f27c87e3ac1f249",
+      "search_text": "android 17 denim jacket parchment ukiyo-e android 17 c17 17 super 17 base dbz dragon ball z painting retro fanart blue orange white gray ukiyo-e parchment scroll portrait"
+    },
+    {
+      "id": "dbw-452",
+      "title": "Goku Black Rose Blades Parchment Ukiyo-e",
+      "filename": "452-goku-black-rose-blades-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/452-goku-black-rose-blades-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/452-goku-black-rose-blades-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG6WMAAqJKC.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "black",
+        "gray",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2532404,
+      "md5": "583eee8ed12dfd0f26d82f50720bcbc1",
+      "search_text": "goku black rose blades parchment ukiyo-e goku black black goku rose ssj rose super saiyan rose dbs dragon ball super painting retro fanart pink black gray white ukiyo-e parchment scroll villain"
+    },
+    {
+      "id": "dbw-453",
+      "title": "Vegeta SSB Blue Lightning Parchment Ukiyo-e",
+      "filename": "453-vegeta-ssb-blue-lightning-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/453-vegeta-ssb-blue-lightning-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/453-vegeta-ssb-blue-lightning-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG6XAAAnm3f.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "lightning"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 3111287,
+      "md5": "39e357e36a14eda664697724e8dfbc44",
+      "search_text": "vegeta ssb blue lightning parchment ukiyo-e vegeta prince vegeta bejita ssb ssgss super saiyan blue blue dbs dragon ball super painting retro fanart cyan white ukiyo-e parchment scroll lightning"
+    },
+    {
+      "id": "dbw-454",
+      "title": "Vegito SSB Energy Blast Parchment Ukiyo-e",
+      "filename": "454-vegito-ssb-energy-blast-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/454-vegito-ssb-energy-blast-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/454-vegito-ssb-energy-blast-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG8WUAAyHD2.jpg",
+      "characters": [
+        "vegito"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "orange",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 3054591,
+      "md5": "347711b91a9d2808eb0e312a66a78392",
+      "search_text": "vegito ssb energy blast parchment ukiyo-e vegito vegetto vegeto ssb ssgss super saiyan blue blue fusion dbs dragon ball super painting retro fanart cyan orange white ukiyo-e parchment scroll action"
+    },
+    {
+      "id": "dbw-455",
+      "title": "Perfect Cell Green Orb Parchment Ukiyo-e",
+      "filename": "455-perfect-cell-green-orb-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/455-perfect-cell-green-orb-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/455-perfect-cell-green-orb-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG9XYAAG0sV.jpg",
+      "characters": [
+        "cell"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "perfect"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "villain"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2753209,
+      "md5": "f175994e3d00a33c85cfd1688c041b36",
+      "search_text": "perfect cell green orb parchment ukiyo-e cell perfect perfect cell dbz dragon ball z painting retro fanart green white black ukiyo-e parchment scroll villain"
+    },
+    {
+      "id": "dbw-456",
+      "title": "Beerus Hakai Sphere Parchment Ukiyo-e",
+      "filename": "456-beerus-hakai-sphere-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/456-beerus-hakai-sphere-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/456-beerus-hakai-sphere-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPG_WcAAX9os.jpg",
+      "characters": [
+        "beerus"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "blue",
+        "white",
+        "gold"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "hakai"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2181422,
+      "md5": "25adad2e67699162f604ce6933a13dc6",
+      "search_text": "beerus hakai sphere parchment ukiyo-e beerus base dbs dragon ball super painting retro fanart purple blue white gold ukiyo-e parchment scroll hakai"
+    },
+    {
+      "id": "dbw-457",
+      "title": "Gohan Beast Purple Orb Parchment Ukiyo-e",
+      "filename": "457-gohan-beast-purple-orb-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/457-gohan-beast-purple-orb-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/457-gohan-beast-purple-orb-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPH2W4AAa7FK.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "beast"
+      ],
+      "series": "movies",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "purple",
+        "silver",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 1919462,
+      "md5": "b532cccdfddbe5f07a2280b80f181172",
+      "search_text": "gohan beast purple orb parchment ukiyo-e gohan son gohan beast gohan beast movie movies film painting retro fanart purple silver white ukiyo-e parchment scroll action"
+    },
+    {
+      "id": "dbw-458",
+      "title": "Bardock Green Ki Blast Parchment Ukiyo-e",
+      "filename": "458-bardock-green-ki-blast-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/458-bardock-green-ki-blast-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/458-bardock-green-ki-blast-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPHAWoAA1pnN.jpg",
+      "characters": [
+        "bardock"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "red",
+        "black",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "saiyan"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2876441,
+      "md5": "68eff01503414a41609b84ef11442341",
+      "search_text": "bardock green ki blast parchment ukiyo-e bardock base dbz dragon ball z painting retro fanart green red black white ukiyo-e parchment scroll saiyan"
+    },
+    {
+      "id": "dbw-459",
+      "title": "Gogeta SSJ4 Crimson Flame Parchment Ukiyo-e",
+      "filename": "459-gogeta-ssj4-crimson-flame-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/459-gogeta-ssj4-crimson-flame-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/459-gogeta-ssj4-crimson-flame-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPHCW0AAo9tM.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj4",
+        "fusion"
+      ],
+      "series": "dbgt",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "white",
+        "blue"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2455432,
+      "md5": "7edbe1349af870030896972ba6fd49c7",
+      "search_text": "gogeta ssj4 crimson flame parchment ukiyo-e gogeta gogetta ssj4 super saiyan 4 ss4 fusion dbgt dragon ball gt gt painting retro fanart red gold white blue ukiyo-e parchment scroll action"
+    },
+    {
+      "id": "dbw-460",
+      "title": "Broly Z LSSJ Green Clouds Parchment Ukiyo-e",
+      "filename": "460-broly-z-lssj-green-clouds-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/460-broly-z-lssj-green-clouds-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/460-broly-z-lssj-green-clouds-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPHnWsAAet1R.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "saiyan"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 3366210,
+      "md5": "61f7df8d8ab2f4bd4e68591e682b0bee",
+      "search_text": "broly z lssj green clouds parchment ukiyo-e broly legendary ssj lssj legendary super saiyan full power ssj movie movies film painting retro fanart green purple white ukiyo-e parchment scroll saiyan"
+    },
+    {
+      "id": "dbw-461",
+      "title": "Goku SSJ3 Reaching Hand Parchment Ukiyo-e",
+      "filename": "461-goku-ssj3-reaching-hand-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/461-goku-ssj3-reaching-hand-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/461-goku-ssj3-reaching-hand-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPHqXEAE5a_Y.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj3"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2938860,
+      "md5": "f73722dd28e86a026d3d51e2edb6bbcc",
+      "search_text": "goku ssj3 reaching hand parchment ukiyo-e goku son goku kakarot kakarotto ssj3 super saiyan 3 ss3 dbz dragon ball z painting retro fanart gold orange white ukiyo-e parchment scroll action"
+    },
+    {
+      "id": "dbw-462",
+      "title": "Piccolo Purple Orb Cape Parchment Ukiyo-e",
+      "filename": "462-piccolo-purple-orb-cape-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/462-piccolo-purple-orb-cape-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/462-piccolo-purple-orb-cape-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPHsXEAAbHAl.jpg",
+      "characters": [
+        "piccolo"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "base"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "cape"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 3190169,
+      "md5": "5c40ec894ddb1dbf2df4b764e93337ae",
+      "search_text": "piccolo purple orb cape parchment ukiyo-e piccolo base dbz dragon ball z painting retro fanart green purple white ukiyo-e parchment scroll cape"
+    },
+    {
+      "id": "dbw-463",
+      "title": "Gogeta SSB Kamehameha Parchment Ukiyo-e",
+      "filename": "463-gogeta-ssb-kamehameha-parchment-ukiyo-e.jpg",
+      "path": "wallpapers/463-gogeta-ssb-kamehameha-parchment-ukiyo-e.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/463-gogeta-ssb-kamehameha-parchment-ukiyo-e.jpg",
+      "original_filename": "HZndPJXWAAArP3k.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "painting",
+        "retro",
+        "fanart"
+      ],
+      "colors": [
+        "cyan",
+        "blue",
+        "white",
+        "gold"
+      ],
+      "tags": [
+        "ukiyo-e",
+        "parchment",
+        "scroll",
+        "kamehameha"
+      ],
+      "orientation": "portrait",
+      "width": 2293,
+      "height": 4096,
+      "aspect": 0.56,
+      "bytes": 2557095,
+      "md5": "90a45c97158999b672c1e38458a08063",
+      "search_text": "gogeta ssb kamehameha parchment ukiyo-e gogeta gogetta ssb ssgss super saiyan blue blue fusion movie movies film painting retro fanart cyan white gold ukiyo-e parchment scroll kamehameha"
+    },
+    {
+      "id": "dbw-464",
+      "title": "Goku SSG White Cape Crimson Aura",
+      "filename": "464-goku-ssg-white-cape-crimson-aura.jpg",
+      "path": "wallpapers/464-goku-ssg-white-cape-crimson-aura.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/464-goku-ssg-white-cape-crimson-aura.jpg",
+      "original_filename": "HZq_xM4W0AEl7A6.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssg"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "white",
+        "dark"
+      ],
+      "tags": [
+        "crimson",
+        "aura",
+        "cape",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 1057308,
+      "md5": "17027b9757769fc96cc75e62308622b9",
+      "search_text": "goku ssg white cape crimson aura goku son goku kakarot kakarotto ssg super saiyan god god dbs dragon ball super painting fanart red black white dark crimson aura cape portrait"
+    },
+    {
+      "id": "dbw-465",
+      "title": "Goku SSJ White Cape Crimson Storm",
+      "filename": "465-goku-ssj-white-cape-crimson-storm.jpg",
+      "path": "wallpapers/465-goku-ssj-white-cape-crimson-storm.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/465-goku-ssj-white-cape-crimson-storm.jpg",
+      "original_filename": "HZq_xMfXwAAzuSl.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "red",
+        "white"
+      ],
+      "tags": [
+        "crimson",
+        "aura",
+        "cape",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 1359016,
+      "md5": "2f01853ca26e20db97c0a9772a781dbd",
+      "search_text": "goku ssj white cape crimson storm goku son goku kakarot kakarotto ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z painting fanart gold orange red white crimson aura cape action"
+    },
+    {
+      "id": "dbw-466",
+      "title": "Goku SSJ Headband Four Star Necklace Crimson",
+      "filename": "466-goku-ssj-headband-four-star-necklace-crimson.jpg",
+      "path": "wallpapers/466-goku-ssj-headband-four-star-necklace-crimson.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/466-goku-ssj-headband-four-star-necklace-crimson.jpg",
+      "original_filename": "HZq_xMsXwAESFw5.jpg",
+      "characters": [
+        "goku",
+        "dragon-balls"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "gold",
+        "orange",
+        "blue"
+      ],
+      "tags": [
+        "crimson",
+        "headband",
+        "leaping",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 1265378,
+      "md5": "942b75019836ec7c961baa5f95c1ff8f",
+      "search_text": "goku ssj headband four star necklace crimson goku son goku kakarot kakarotto dragon balls dragon ball four star ball dragon radar ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z painting fanart red gold orange blue crimson headband leaping action"
+    },
+    {
+      "id": "dbw-467",
+      "title": "Gogeta SSJ Fusion Reborn Crimson Aura",
+      "filename": "467-gogeta-ssj-fusion-reborn-crimson-aura.jpg",
+      "path": "wallpapers/467-gogeta-ssj-fusion-reborn-crimson-aura.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/467-gogeta-ssj-fusion-reborn-crimson-aura.jpg",
+      "original_filename": "HZq_xMyWEAAtk0k.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "red",
+        "blue",
+        "white"
+      ],
+      "tags": [
+        "crimson",
+        "aura",
+        "full-body",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 1487257,
+      "md5": "6ba418ae4172b7ae295b81d00d19d3ad",
+      "search_text": "gogeta ssj fusion reborn crimson aura gogeta gogetta ssj super saiyan super saiyan 1 ssj1 ss1 fusion movie movies film painting fanart gold red blue white crimson aura full-body portrait"
+    },
+    {
+      "id": "dbw-468",
+      "title": "Goku SSJ MUI and SSJ4 Evolution Crimson",
+      "filename": "468-goku-ssj-mui-and-ssj4-evolution-crimson.jpg",
+      "path": "wallpapers/468-goku-ssj-mui-and-ssj4-evolution-crimson.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/468-goku-ssj-mui-and-ssj4-evolution-crimson.jpg",
+      "original_filename": "HZq_xNCWoAA4wG0.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "mui",
+        "ssj4"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "silver",
+        "gold",
+        "orange"
+      ],
+      "tags": [
+        "crimson",
+        "evolution",
+        "trio",
+        "power-up"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 1463194,
+      "md5": "a6a20615623fa462fdc93ac68101d1db",
+      "search_text": "goku ssj mui and ssj4 evolution crimson goku son goku kakarot kakarotto ssj super saiyan super saiyan 1 ssj1 ss1 mui ultra instinct mastered ultra instinct ui ssj4 super saiyan 4 ss4 dbs dragon ball super painting fanart red silver gold orange crimson evolution trio power-up"
+    },
+    {
+      "id": "dbw-469",
+      "title": "Goku SSG Power Pole Crimson Dark",
+      "filename": "469-goku-ssg-power-pole-crimson-dark.jpg",
+      "path": "wallpapers/469-goku-ssg-power-pole-crimson-dark.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/469-goku-ssg-power-pole-crimson-dark.jpg",
+      "original_filename": "HZq_xNlW4AAl90G.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssg"
+      ],
+      "series": "dbs",
+      "style": [
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "dark",
+        "orange"
+      ],
+      "tags": [
+        "crimson",
+        "power-pole",
+        "nyoibo",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 762824,
+      "md5": "00acf7a4be688426dae1370f799a23c3",
+      "search_text": "goku ssg power pole crimson dark goku son goku kakarot kakarotto ssg super saiyan god god dbs dragon ball super painting fanart red black dark orange crimson power-pole nyoibo action"
+    },
+    {
+      "id": "dbw-470",
+      "title": "Goku Black Rose Scythe Crimson Backdrop",
+      "filename": "470-goku-black-rose-scythe-crimson-backdrop.jpg",
+      "path": "wallpapers/470-goku-black-rose-scythe-crimson-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/470-goku-black-rose-scythe-crimson-backdrop.jpg",
+      "original_filename": "HZQjcEWWcAAEVhN.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "pink",
+        "black"
+      ],
+      "tags": [
+        "scythe",
+        "villain",
+        "arms-crossed",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 2296,
+      "height": 4096,
+      "aspect": 0.561,
+      "bytes": 843757,
+      "md5": "7ab2ac6888228a0955965d04311e37d9",
+      "search_text": "goku black rose scythe crimson backdrop goku black black goku rose ssj rose super saiyan rose dbs dragon ball super anime fanart red pink black scythe villain arms-crossed portrait"
+    },
+    {
+      "id": "dbw-471",
+      "title": "Goku SSG Standing Magenta Backdrop",
+      "filename": "471-goku-ssg-standing-magenta-backdrop.jpg",
+      "path": "wallpapers/471-goku-ssg-standing-magenta-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/471-goku-ssg-standing-magenta-backdrop.jpg",
+      "original_filename": "HZYf-oCboAASxJl.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssg"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "pink",
+        "red",
+        "orange",
+        "purple"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "cel-shaded",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 976602,
+      "md5": "ff626a9825c4a28bb9da38eb957e5bbd",
+      "search_text": "goku ssg standing magenta backdrop goku son goku kakarot kakarotto ssg super saiyan god god dbs dragon ball super anime fanart pink red orange purple full-body standing cel-shaded portrait"
+    },
+    {
+      "id": "dbw-472",
+      "title": "Gogeta SSJ Halo Standing Gold Backdrop",
+      "filename": "472-gogeta-ssj-halo-standing-gold-backdrop.jpg",
+      "path": "wallpapers/472-gogeta-ssj-halo-standing-gold-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/472-gogeta-ssj-halo-standing-gold-backdrop.jpg",
+      "original_filename": "HZYf5yebkAA1y3u.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj",
+        "fusion"
+      ],
+      "series": "movies",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "orange",
+        "blue",
+        "white"
+      ],
+      "tags": [
+        "full-body",
+        "halo",
+        "standing",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 1084678,
+      "md5": "398101e67c6306536aaedee4da6e6a22",
+      "search_text": "gogeta ssj halo standing gold backdrop gogeta gogetta ssj super saiyan super saiyan 1 ssj1 ss1 fusion movie movies film anime fanart gold orange blue white full-body halo standing portrait"
+    },
+    {
+      "id": "dbw-473",
+      "title": "Goku MUI Shirtless Silver Backdrop",
+      "filename": "473-goku-mui-shirtless-silver-backdrop.jpg",
+      "path": "wallpapers/473-goku-mui-shirtless-silver-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/473-goku-mui-shirtless-silver-backdrop.jpg",
+      "original_filename": "HZYf6d2a8AAu6rW.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "mui"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "silver",
+        "white",
+        "orange",
+        "gray"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "shirtless",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 1078356,
+      "md5": "a516035dc33cd7935b60f9fdcbeacfd1",
+      "search_text": "goku mui shirtless silver backdrop goku son goku kakarot kakarotto mui ultra instinct mastered ultra instinct ui dbs dragon ball super anime fanart silver white orange gray full-body standing shirtless portrait"
+    },
+    {
+      "id": "dbw-474",
+      "title": "Gotenks SSJ3 Peace Sign Gold Backdrop",
+      "filename": "474-gotenks-ssj3-peace-sign-gold-backdrop.jpg",
+      "path": "wallpapers/474-gotenks-ssj3-peace-sign-gold-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/474-gotenks-ssj3-peace-sign-gold-backdrop.jpg",
+      "original_filename": "HZYf78NbAAA-lL0.jpg",
+      "characters": [
+        "gotenks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj3",
+        "fusion"
+      ],
+      "series": "dbz",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "blue",
+        "cyan"
+      ],
+      "tags": [
+        "full-body",
+        "peace-sign",
+        "standing",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 1236226,
+      "md5": "6f1a12bf4770cef5f3da703a82dfd4b7",
+      "search_text": "gotenks ssj3 peace sign gold backdrop gotenks gotenks ssj3 fusion gotenks ssj3 super saiyan 3 ss3 fusion dbz dragon ball z anime fanart gold yellow blue cyan full-body peace-sign standing portrait"
+    },
+    {
+      "id": "dbw-475",
+      "title": "Gogeta SSJ4 Standing Crimson Backdrop",
+      "filename": "475-gogeta-ssj4-standing-crimson-backdrop.jpg",
+      "path": "wallpapers/475-gogeta-ssj4-standing-crimson-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/475-gogeta-ssj4-standing-crimson-backdrop.jpg",
+      "original_filename": "HZYf8naaoAAZBbC.jpg",
+      "characters": [
+        "gogeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj4",
+        "fusion"
+      ],
+      "series": "dbgt",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "blue",
+        "white",
+        "dark"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "arms-crossed",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 1065039,
+      "md5": "b4d99a3b90bb2a4277fd3ac222a51d00",
+      "search_text": "gogeta ssj4 standing crimson backdrop gogeta gogetta ssj4 super saiyan 4 ss4 fusion dbgt dragon ball gt gt anime fanart red blue white dark full-body standing arms-crossed portrait"
+    },
+    {
+      "id": "dbw-476",
+      "title": "Gohan Beast Standing Silver Backdrop",
+      "filename": "476-gohan-beast-standing-silver-backdrop.jpg",
+      "path": "wallpapers/476-gohan-beast-standing-silver-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/476-gohan-beast-standing-silver-backdrop.jpg",
+      "original_filename": "HZYf9-lacAASi2b.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "beast"
+      ],
+      "series": "movies",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "silver",
+        "purple",
+        "gray",
+        "white"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "smirk",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 990512,
+      "md5": "9c22a1e6ec3feda7efdae1b44d6540d3",
+      "search_text": "gohan beast standing silver backdrop gohan son gohan beast gohan beast movie movies film anime fanart silver purple gray white full-body standing smirk portrait"
+    },
+    {
+      "id": "dbw-477",
+      "title": "Vegeta SSB Shirtless Blue Backdrop",
+      "filename": "477-vegeta-ssb-shirtless-blue-backdrop.jpg",
+      "path": "wallpapers/477-vegeta-ssb-shirtless-blue-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/477-vegeta-ssb-shirtless-blue-backdrop.jpg",
+      "original_filename": "HZYf_OZaEAAzBAc.jpg",
+      "characters": [
+        "vegeta"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssb"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "blue",
+        "cyan",
+        "white"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "shirtless",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 1053355,
+      "md5": "daf70ea77a11fd5826380d6e938a3803",
+      "search_text": "vegeta ssb shirtless blue backdrop vegeta prince vegeta bejita ssb ssgss super saiyan blue blue dbs dragon ball super anime fanart cyan white full-body standing shirtless portrait"
+    },
+    {
+      "id": "dbw-478",
+      "title": "Goku Black Crimson Rose Standing Backdrop",
+      "filename": "478-goku-black-crimson-rose-standing-backdrop.jpg",
+      "path": "wallpapers/478-goku-black-crimson-rose-standing-backdrop.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/478-goku-black-crimson-rose-standing-backdrop.jpg",
+      "original_filename": "HZYgAcvbAAAfjij.jpg",
+      "characters": [
+        "goku-black"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "rose"
+      ],
+      "series": "dbs",
+      "style": [
+        "anime",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "black",
+        "gray"
+      ],
+      "tags": [
+        "full-body",
+        "standing",
+        "villain",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1896,
+      "height": 4096,
+      "aspect": 0.463,
+      "bytes": 822235,
+      "md5": "1dd177b53c63f9d2f6ab3f27293da4a4",
+      "search_text": "goku black crimson rose standing backdrop goku black black goku rose ssj rose super saiyan rose dbs dragon ball super anime fanart red black gray full-body standing villain portrait"
+    },
+    {
+      "id": "dbw-479",
+      "title": "Goku SSJ3 Dragon Fist Ink Splatter",
+      "filename": "479-goku-ssj3-dragon-fist-ink-splatter.jpg",
+      "path": "wallpapers/479-goku-ssj3-dragon-fist-ink-splatter.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/479-goku-ssj3-dragon-fist-ink-splatter.jpg",
+      "original_filename": "HZznzP0W0AA5_lW.jpg",
+      "characters": [
+        "goku",
+        "shenron"
+      ],
+      "character_count": 2,
+      "is_group": false,
+      "forms": [
+        "ssj3"
+      ],
+      "series": "movies",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "white",
+        "black",
+        "purple"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "dragon-fist",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 768,
+      "height": 1536,
+      "aspect": 0.5,
+      "bytes": 288683,
+      "md5": "ed36552eeea441061f2ef438531e54e9",
+      "search_text": "goku ssj3 dragon fist ink splatter goku son goku kakarot kakarotto shenron shenlong eternal dragon ssj3 super saiyan 3 ss3 movie movies film sketch painting fanart gold white black purple sumi-e ink dragon-fist action"
+    },
+    {
+      "id": "dbw-480",
+      "title": "Gohan SSJ2 Energy Orb Ink Splatter",
+      "filename": "480-gohan-ssj2-energy-orb-ink-splatter.jpg",
+      "path": "wallpapers/480-gohan-ssj2-energy-orb-ink-splatter.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/480-gohan-ssj2-energy-orb-ink-splatter.jpg",
+      "original_filename": "HZznzP0WwAALtnR.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "close-up",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 768,
+      "height": 1536,
+      "aspect": 0.5,
+      "bytes": 278810,
+      "md5": "6fcf25c5c6d90947f7f91a3ee39ae193",
+      "search_text": "gohan ssj2 energy orb ink splatter gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z sketch painting fanart gold purple white black sumi-e ink close-up action"
+    },
+    {
+      "id": "dbw-481",
+      "title": "Goku SSG Ink Reflection Puddle",
+      "filename": "481-goku-ssg-ink-reflection-puddle.jpg",
+      "path": "wallpapers/481-goku-ssg-ink-reflection-puddle.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/481-goku-ssg-ink-reflection-puddle.jpg",
+      "original_filename": "HZznzPwWsAAPg3c.jpg",
+      "characters": [
+        "goku"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssg"
+      ],
+      "series": "dbs",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "red",
+        "purple",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "reflection",
+        "moody"
+      ],
+      "orientation": "portrait",
+      "width": 1024,
+      "height": 2048,
+      "aspect": 0.5,
+      "bytes": 510297,
+      "md5": "eeb55b67e89fc0a819a3635ad0c4d312",
+      "search_text": "goku ssg ink reflection puddle goku son goku kakarot kakarotto ssg super saiyan god god dbs dragon ball super sketch painting fanart red purple white black sumi-e ink reflection moody"
+    },
+    {
+      "id": "dbw-482",
+      "title": "Gohan SSJ2 Father Son Split Ink",
+      "filename": "482-gohan-ssj2-father-son-split-ink.jpg",
+      "path": "wallpapers/482-gohan-ssj2-father-son-split-ink.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/482-gohan-ssj2-father-son-split-ink.jpg",
+      "original_filename": "HZznzPxX0AAaPx-.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "blue",
+        "white"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "split",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 768,
+      "height": 1536,
+      "aspect": 0.5,
+      "bytes": 218426,
+      "md5": "5d068d1d22431a00a5bba9d0467a1d75",
+      "search_text": "gohan ssj2 father son split ink gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z sketch painting fanart gold purple blue white sumi-e ink split action"
+    },
+    {
+      "id": "dbw-483",
+      "title": "Future Trunks SSJ Sword Ink Splatter",
+      "filename": "483-future-trunks-ssj-sword-ink-splatter.jpg",
+      "path": "wallpapers/483-future-trunks-ssj-sword-ink-splatter.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/483-future-trunks-ssj-sword-ink-splatter.jpg",
+      "original_filename": "HZznzPzXgAA-Pkz.jpg",
+      "characters": [
+        "future-trunks"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj"
+      ],
+      "series": "dbz",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "blue",
+        "purple",
+        "white"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "sword",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 1024,
+      "height": 2048,
+      "aspect": 0.5,
+      "bytes": 583141,
+      "md5": "0070ca282aaf66503e2d09ece289be30",
+      "search_text": "future trunks ssj sword ink splatter future trunks trunks ssj super saiyan super saiyan 1 ssj1 ss1 dbz dragon ball z sketch painting fanart gold blue purple white sumi-e ink sword action"
+    },
+    {
+      "id": "dbw-484",
+      "title": "Broly Z LSSJ Crimson Ribbon Ink Splatter",
+      "filename": "484-broly-z-lssj-crimson-ribbon-ink-splatter.jpg",
+      "path": "wallpapers/484-broly-z-lssj-crimson-ribbon-ink-splatter.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/484-broly-z-lssj-crimson-ribbon-ink-splatter.jpg",
+      "original_filename": "HZznzQaXQAAzEC5.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "red",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "saiyan",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1024,
+      "height": 2048,
+      "aspect": 0.5,
+      "bytes": 478864,
+      "md5": "9b2d8a87ca0b3163820f3b25d6ac5cf4",
+      "search_text": "broly z lssj crimson ribbon ink splatter broly legendary ssj lssj legendary super saiyan full power ssj movie movies film sketch painting fanart green red white black sumi-e ink saiyan portrait"
+    },
+    {
+      "id": "dbw-485",
+      "title": "Broly Z LSSJ Roaring Green Ink Splatter",
+      "filename": "485-broly-z-lssj-roaring-green-ink-splatter.jpg",
+      "path": "wallpapers/485-broly-z-lssj-roaring-green-ink-splatter.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/485-broly-z-lssj-roaring-green-ink-splatter.jpg",
+      "original_filename": "HZznzQWXMAA5E0C.jpg",
+      "characters": [
+        "broly"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "legendary-ssj"
+      ],
+      "series": "movies",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "green",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "roar",
+        "action"
+      ],
+      "orientation": "portrait",
+      "width": 1024,
+      "height": 2048,
+      "aspect": 0.5,
+      "bytes": 517517,
+      "md5": "0ea16c1e17d189ea49203562ad30936a",
+      "search_text": "broly z lssj roaring green ink splatter broly legendary ssj lssj legendary super saiyan full power ssj movie movies film sketch painting fanart green white black sumi-e ink roar action"
+    },
+    {
+      "id": "dbw-486",
+      "title": "Teen Gohan SSJ2 Black Drips Ink Portrait",
+      "filename": "486-teen-gohan-ssj2-black-drips-ink-portrait.jpg",
+      "path": "wallpapers/486-teen-gohan-ssj2-black-drips-ink-portrait.jpg",
+      "url": "https://raw.githubusercontent.com/KamehamehaCoder/dragonball-wallpapers/main/wallpapers/486-teen-gohan-ssj2-black-drips-ink-portrait.jpg",
+      "original_filename": "HZznzQZXIAA359I.jpg",
+      "characters": [
+        "gohan"
+      ],
+      "character_count": 1,
+      "is_group": false,
+      "forms": [
+        "ssj2"
+      ],
+      "series": "dbz",
+      "style": [
+        "sketch",
+        "painting",
+        "fanart"
+      ],
+      "colors": [
+        "gold",
+        "purple",
+        "white",
+        "black"
+      ],
+      "tags": [
+        "sumi-e",
+        "ink",
+        "drip",
+        "portrait"
+      ],
+      "orientation": "portrait",
+      "width": 1024,
+      "height": 2048,
+      "aspect": 0.5,
+      "bytes": 538442,
+      "md5": "bd7f981db6d09059640415e740865fd7",
+      "search_text": "teen gohan ssj2 black drips ink portrait gohan son gohan ssj2 super saiyan 2 ss2 dbz dragon ball z sketch painting fanart gold purple white black sumi-e ink drip portrait"
     }
   ]
 }

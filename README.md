@@ -1,12 +1,12 @@
 # Dragon Ball Wallpapers
 
-Curated, deduplicated, and richly labeled collection of **348 Dragon Ball wallpapers** (`218.32 MB`) with searchable JSON metadata for app integration.
+Curated, deduplicated, and richly labeled collection of **486 Dragon Ball wallpapers** (`345.05 MB`) with searchable JSON metadata for app integration.
 
 ## Repository Structure
 
 ```
 dragonball-wallpapers/
-├── wallpapers/          # 348 original-quality wallpapers with clean descriptive filenames
+├── wallpapers/          # 486 original-quality wallpapers with clean descriptive filenames
 ├── wallpapers.json      # Full searchable catalog (characters, forms, series, styles, colors, tags, URLs)
 ├── characters.json      # Fast character filter index (slug -> name, aliases, count, wallpaper IDs)
 └── README.md
@@ -14,19 +14,19 @@ dragonball-wallpapers/
 
 ## Collection Summary
 
-- **Total wallpapers:** 348 (deduplicated from 350 source files; 1 exact duplicate skipped, 1 non-Dragon Ball photo excluded)
-- **Total size:** 218.32 MB
-- **Breakdown:** 244 solo · 63 duo (2 characters) · 36 group (3+ characters) · 5 scenery/objects/unconfirmed
-- **Unique characters/subjects:** 73
+- **Total wallpapers:** 486 (348 initial + 138 added from batch 2; exact duplicate & near-duplicate excluded)
+- **Total size:** 345.05 MB
+- **Breakdown:** 367 solo · 76 duo (2 characters) · 38 group (3+ characters) · 5 scenery/objects/unconfirmed
+- **Unique characters/subjects:** 76
 
 ### Series Breakdown
-- **DBZ**: 129
-- **DBS**: 52
-- **MOVIES**: 52
-- **MANGA**: 41
+- **DBZ**: 195
+- **DBS**: 89
+- **MOVIES**: 74
+- **MANGA**: 43
+- **DB**: 34
 - **DAIMA**: 31
-- **DB**: 27
-- **DBGT**: 14
+- **DBGT**: 18
 - **HEROES**: 1
 - **UNKNOWN**: 1
 
@@ -34,33 +34,33 @@ dragonball-wallpapers/
 
 | Slug | Name | Wallpapers |
 |------|------|------------|
-| `goku` | Goku | 160 |
-| `gohan` | Gohan | 56 |
-| `vegeta` | Vegeta | 51 |
-| `gogeta` | Gogeta | 20 |
-| `krillin` | Krillin | 20 |
-| `piccolo` | Piccolo | 19 |
-| `bardock` | Bardock | 18 |
-| `vegito` | Vegito | 16 |
-| `bulma` | Bulma | 14 |
-| `broly` | Broly | 13 |
-| `frieza` | Frieza | 12 |
-| `future-trunks` | Future Trunks | 12 |
-| `android-18` | Android 18 | 11 |
-| `shenron` | Shenron | 11 |
-| `master-roshi` | Master Roshi | 10 |
-| `kid-trunks` | Kid Trunks | 8 |
-| `cell` | Cell | 7 |
-| `goku-black` | Goku Black | 7 |
-| `android-17` | Android 17 | 6 |
-| `goten` | Goten | 6 |
-| `chi-chi` | Chi-Chi | 5 |
-| `android-21` | Android 21 | 4 |
-| `dragon-balls` | Dragon Balls | 4 |
-| `oolong` | Oolong | 4 |
-| `puar` | Puar | 4 |
+| `goku` | Goku | 187 |
+| `gohan` | Gohan | 71 |
+| `vegeta` | Vegeta | 64 |
+| `gogeta` | Gogeta | 29 |
+| `piccolo` | Piccolo | 28 |
+| `krillin` | Krillin | 23 |
+| `broly` | Broly | 21 |
+| `bardock` | Bardock | 20 |
+| `vegito` | Vegito | 20 |
+| `frieza` | Frieza | 18 |
+| `future-trunks` | Future Trunks | 18 |
+| `bulma` | Bulma | 15 |
+| `goku-black` | Goku Black | 15 |
+| `shenron` | Shenron | 15 |
+| `cell` | Cell | 14 |
+| `android-18` | Android 18 | 13 |
+| `master-roshi` | Master Roshi | 12 |
+| `android-17` | Android 17 | 11 |
+| `kid-trunks` | Kid Trunks | 10 |
+| `beerus` | Beerus | 7 |
+| `goten` | Goten | 7 |
+| `chi-chi` | Chi-Chi | 6 |
+| `dragon-balls` | Dragon Balls | 6 |
+| `jiren` | Jiren | 6 |
+| `kid-buu` | Kid Buu | 5 |
 
-*(Full list of all 73 slugs lives in [`characters.json`](characters.json).)*
+*(Full list of all 76 slugs lives in [`characters.json`](characters.json).)*
 
 ## How Search & Multi-Character Tagging Works
 
