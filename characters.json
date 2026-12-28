@@ -6,7 +6,7 @@
       "kakarot",
       "kakarotto"
     ],
-    "count": 187,
+    "count": 232,
     "ids": [
       "dbw-001",
       "dbw-002",
@@ -194,7 +194,52 @@
       "dbw-471",
       "dbw-473",
       "dbw-479",
-      "dbw-481"
+      "dbw-481",
+      "dbw-487",
+      "dbw-499",
+      "dbw-504",
+      "dbw-505",
+      "dbw-506",
+      "dbw-509",
+      "dbw-510",
+      "dbw-511",
+      "dbw-513",
+      "dbw-514",
+      "dbw-516",
+      "dbw-520",
+      "dbw-523",
+      "dbw-529",
+      "dbw-533",
+      "dbw-534",
+      "dbw-542",
+      "dbw-546",
+      "dbw-551",
+      "dbw-553",
+      "dbw-554",
+      "dbw-555",
+      "dbw-556",
+      "dbw-564",
+      "dbw-566",
+      "dbw-568",
+      "dbw-570",
+      "dbw-574",
+      "dbw-575",
+      "dbw-577",
+      "dbw-578",
+      "dbw-579",
+      "dbw-586",
+      "dbw-587",
+      "dbw-589",
+      "dbw-590",
+      "dbw-591",
+      "dbw-592",
+      "dbw-593",
+      "dbw-598",
+      "dbw-599",
+      "dbw-600",
+      "dbw-608",
+      "dbw-609",
+      "dbw-610"
     ]
   },
   "gohan": {
@@ -202,7 +247,7 @@
     "aliases": [
       "son gohan"
     ],
-    "count": 71,
+    "count": 91,
     "ids": [
       "dbw-002",
       "dbw-012",
@@ -274,7 +319,27 @@
       "dbw-476",
       "dbw-480",
       "dbw-482",
-      "dbw-486"
+      "dbw-486",
+      "dbw-527",
+      "dbw-539",
+      "dbw-545",
+      "dbw-557",
+      "dbw-558",
+      "dbw-559",
+      "dbw-560",
+      "dbw-561",
+      "dbw-562",
+      "dbw-565",
+      "dbw-569",
+      "dbw-581",
+      "dbw-582",
+      "dbw-583",
+      "dbw-584",
+      "dbw-585",
+      "dbw-591",
+      "dbw-593",
+      "dbw-603",
+      "dbw-609"
     ]
   },
   "vegeta": {
@@ -283,7 +348,7 @@
       "prince vegeta",
       "bejita"
     ],
-    "count": 64,
+    "count": 88,
     "ids": [
       "dbw-002",
       "dbw-011",
@@ -348,7 +413,31 @@
       "dbw-438",
       "dbw-447",
       "dbw-453",
-      "dbw-477"
+      "dbw-477",
+      "dbw-506",
+      "dbw-507",
+      "dbw-514",
+      "dbw-515",
+      "dbw-518",
+      "dbw-519",
+      "dbw-523",
+      "dbw-528",
+      "dbw-529",
+      "dbw-531",
+      "dbw-533",
+      "dbw-534",
+      "dbw-536",
+      "dbw-547",
+      "dbw-549",
+      "dbw-550",
+      "dbw-553",
+      "dbw-564",
+      "dbw-565",
+      "dbw-591",
+      "dbw-592",
+      "dbw-595",
+      "dbw-606",
+      "dbw-610"
     ]
   },
   "gogeta": {
@@ -356,7 +445,7 @@
     "aliases": [
       "gogetta"
     ],
-    "count": 29,
+    "count": 35,
     "ids": [
       "dbw-013",
       "dbw-049",
@@ -386,13 +475,19 @@
       "dbw-463",
       "dbw-467",
       "dbw-472",
-      "dbw-475"
+      "dbw-475",
+      "dbw-488",
+      "dbw-489",
+      "dbw-490",
+      "dbw-491",
+      "dbw-512",
+      "dbw-602"
     ]
   },
   "piccolo": {
     "name": "Piccolo",
     "aliases": [],
-    "count": 28,
+    "count": 31,
     "ids": [
       "dbw-002",
       "dbw-012",
@@ -421,13 +516,121 @@
       "dbw-421",
       "dbw-441",
       "dbw-449",
-      "dbw-462"
+      "dbw-462",
+      "dbw-593",
+      "dbw-603",
+      "dbw-607"
+    ]
+  },
+  "goku-black": {
+    "name": "Goku Black",
+    "aliases": [
+      "goku black",
+      "black goku",
+      "rose"
+    ],
+    "count": 27,
+    "ids": [
+      "dbw-006",
+      "dbw-019",
+      "dbw-022",
+      "dbw-026",
+      "dbw-080",
+      "dbw-141",
+      "dbw-175",
+      "dbw-366",
+      "dbw-380",
+      "dbw-394",
+      "dbw-412",
+      "dbw-429",
+      "dbw-452",
+      "dbw-470",
+      "dbw-478",
+      "dbw-493",
+      "dbw-494",
+      "dbw-495",
+      "dbw-496",
+      "dbw-497",
+      "dbw-498",
+      "dbw-499",
+      "dbw-500",
+      "dbw-501",
+      "dbw-502",
+      "dbw-503",
+      "dbw-548"
+    ]
+  },
+  "frieza": {
+    "name": "Frieza",
+    "aliases": [
+      "freeza",
+      "frieza"
+    ],
+    "count": 26,
+    "ids": [
+      "dbw-002",
+      "dbw-007",
+      "dbw-099",
+      "dbw-100",
+      "dbw-141",
+      "dbw-148",
+      "dbw-156",
+      "dbw-160",
+      "dbw-171",
+      "dbw-199",
+      "dbw-288",
+      "dbw-289",
+      "dbw-365",
+      "dbw-372",
+      "dbw-414",
+      "dbw-436",
+      "dbw-444",
+      "dbw-450",
+      "dbw-525",
+      "dbw-529",
+      "dbw-567",
+      "dbw-571",
+      "dbw-572",
+      "dbw-573",
+      "dbw-576",
+      "dbw-580"
+    ]
+  },
+  "bardock": {
+    "name": "Bardock",
+    "aliases": [],
+    "count": 24,
+    "ids": [
+      "dbw-008",
+      "dbw-025",
+      "dbw-093",
+      "dbw-159",
+      "dbw-196",
+      "dbw-197",
+      "dbw-222",
+      "dbw-295",
+      "dbw-296",
+      "dbw-297",
+      "dbw-298",
+      "dbw-299",
+      "dbw-300",
+      "dbw-301",
+      "dbw-302",
+      "dbw-303",
+      "dbw-304",
+      "dbw-314",
+      "dbw-359",
+      "dbw-458",
+      "dbw-492",
+      "dbw-508",
+      "dbw-542",
+      "dbw-601"
     ]
   },
   "krillin": {
     "name": "Krillin",
     "aliases": [],
-    "count": 23,
+    "count": 24,
     "ids": [
       "dbw-002",
       "dbw-012",
@@ -451,13 +654,14 @@
       "dbw-323",
       "dbw-383",
       "dbw-398",
-      "dbw-405"
+      "dbw-405",
+      "dbw-529"
     ]
   },
   "broly": {
     "name": "Broly",
     "aliases": [],
-    "count": 21,
+    "count": 23,
     "ids": [
       "dbw-021",
       "dbw-076",
@@ -479,34 +683,9 @@
       "dbw-422",
       "dbw-460",
       "dbw-484",
-      "dbw-485"
-    ]
-  },
-  "bardock": {
-    "name": "Bardock",
-    "aliases": [],
-    "count": 20,
-    "ids": [
-      "dbw-008",
-      "dbw-025",
-      "dbw-093",
-      "dbw-159",
-      "dbw-196",
-      "dbw-197",
-      "dbw-222",
-      "dbw-295",
-      "dbw-296",
-      "dbw-297",
-      "dbw-298",
-      "dbw-299",
-      "dbw-300",
-      "dbw-301",
-      "dbw-302",
-      "dbw-303",
-      "dbw-304",
-      "dbw-314",
-      "dbw-359",
-      "dbw-458"
+      "dbw-485",
+      "dbw-514",
+      "dbw-596"
     ]
   },
   "vegito": {
@@ -515,7 +694,7 @@
       "vegetto",
       "vegeto"
     ],
-    "count": 20,
+    "count": 21,
     "ids": [
       "dbw-031",
       "dbw-049",
@@ -536,35 +715,8 @@
       "dbw-353",
       "dbw-390",
       "dbw-431",
-      "dbw-454"
-    ]
-  },
-  "frieza": {
-    "name": "Frieza",
-    "aliases": [
-      "freeza",
-      "frieza"
-    ],
-    "count": 18,
-    "ids": [
-      "dbw-002",
-      "dbw-007",
-      "dbw-099",
-      "dbw-100",
-      "dbw-141",
-      "dbw-148",
-      "dbw-156",
-      "dbw-160",
-      "dbw-171",
-      "dbw-199",
-      "dbw-288",
-      "dbw-289",
-      "dbw-365",
-      "dbw-372",
-      "dbw-414",
-      "dbw-436",
-      "dbw-444",
-      "dbw-450"
+      "dbw-454",
+      "dbw-594"
     ]
   },
   "future-trunks": {
@@ -573,7 +725,7 @@
       "trunks",
       "future trunks"
     ],
-    "count": 18,
+    "count": 20,
     "ids": [
       "dbw-089",
       "dbw-090",
@@ -592,7 +744,35 @@
       "dbw-400",
       "dbw-442",
       "dbw-446",
-      "dbw-483"
+      "dbw-483",
+      "dbw-593",
+      "dbw-597"
+    ]
+  },
+  "shenron": {
+    "name": "Shenron",
+    "aliases": [
+      "shenlong",
+      "eternal dragon"
+    ],
+    "count": 16,
+    "ids": [
+      "dbw-067",
+      "dbw-097",
+      "dbw-132",
+      "dbw-138",
+      "dbw-139",
+      "dbw-145",
+      "dbw-157",
+      "dbw-209",
+      "dbw-210",
+      "dbw-307",
+      "dbw-331",
+      "dbw-352",
+      "dbw-399",
+      "dbw-448",
+      "dbw-479",
+      "dbw-546"
     ]
   },
   "bulma": {
@@ -617,57 +797,6 @@
       "dbw-405"
     ]
   },
-  "goku-black": {
-    "name": "Goku Black",
-    "aliases": [
-      "goku black",
-      "black goku",
-      "rose"
-    ],
-    "count": 15,
-    "ids": [
-      "dbw-006",
-      "dbw-019",
-      "dbw-022",
-      "dbw-026",
-      "dbw-080",
-      "dbw-141",
-      "dbw-175",
-      "dbw-366",
-      "dbw-380",
-      "dbw-394",
-      "dbw-412",
-      "dbw-429",
-      "dbw-452",
-      "dbw-470",
-      "dbw-478"
-    ]
-  },
-  "shenron": {
-    "name": "Shenron",
-    "aliases": [
-      "shenlong",
-      "eternal dragon"
-    ],
-    "count": 15,
-    "ids": [
-      "dbw-067",
-      "dbw-097",
-      "dbw-132",
-      "dbw-138",
-      "dbw-139",
-      "dbw-145",
-      "dbw-157",
-      "dbw-209",
-      "dbw-210",
-      "dbw-307",
-      "dbw-331",
-      "dbw-352",
-      "dbw-399",
-      "dbw-448",
-      "dbw-479"
-    ]
-  },
   "cell": {
     "name": "Cell",
     "aliases": [],
@@ -687,6 +816,31 @@
       "dbw-416",
       "dbw-432",
       "dbw-455"
+    ]
+  },
+  "kid-trunks": {
+    "name": "Kid Trunks",
+    "aliases": [
+      "trunks",
+      "kid trunks",
+      "present trunks"
+    ],
+    "count": 14,
+    "ids": [
+      "dbw-012",
+      "dbw-048",
+      "dbw-126",
+      "dbw-136",
+      "dbw-143",
+      "dbw-152",
+      "dbw-336",
+      "dbw-339",
+      "dbw-376",
+      "dbw-405",
+      "dbw-524",
+      "dbw-540",
+      "dbw-543",
+      "dbw-544"
     ]
   },
   "android-18": {
@@ -720,7 +874,7 @@
       "kame sennin",
       "muten roshi"
     ],
-    "count": 12,
+    "count": 13,
     "ids": [
       "dbw-002",
       "dbw-040",
@@ -733,7 +887,8 @@
       "dbw-185",
       "dbw-186",
       "dbw-373",
-      "dbw-405"
+      "dbw-405",
+      "dbw-525"
     ]
   },
   "android-17": {
@@ -758,31 +913,10 @@
       "dbw-451"
     ]
   },
-  "kid-trunks": {
-    "name": "Kid Trunks",
-    "aliases": [
-      "trunks",
-      "kid trunks",
-      "present trunks"
-    ],
-    "count": 10,
-    "ids": [
-      "dbw-012",
-      "dbw-048",
-      "dbw-126",
-      "dbw-136",
-      "dbw-143",
-      "dbw-152",
-      "dbw-336",
-      "dbw-339",
-      "dbw-376",
-      "dbw-405"
-    ]
-  },
   "beerus": {
     "name": "Beerus",
     "aliases": [],
-    "count": 7,
+    "count": 11,
     "ids": [
       "dbw-088",
       "dbw-220",
@@ -790,7 +924,11 @@
       "dbw-384",
       "dbw-434",
       "dbw-443",
-      "dbw-456"
+      "dbw-456",
+      "dbw-533",
+      "dbw-538",
+      "dbw-552",
+      "dbw-604"
     ]
   },
   "goten": {
@@ -798,7 +936,7 @@
     "aliases": [
       "son goten"
     ],
-    "count": 7,
+    "count": 10,
     "ids": [
       "dbw-012",
       "dbw-126",
@@ -806,7 +944,10 @@
       "dbw-143",
       "dbw-154",
       "dbw-339",
-      "dbw-405"
+      "dbw-405",
+      "dbw-540",
+      "dbw-543",
+      "dbw-544"
     ]
   },
   "chi-chi": {
@@ -814,14 +955,60 @@
     "aliases": [
       "chichi"
     ],
-    "count": 6,
+    "count": 7,
     "ids": [
       "dbw-012",
       "dbw-154",
       "dbw-330",
       "dbw-338",
       "dbw-345",
-      "dbw-405"
+      "dbw-405",
+      "dbw-609"
+    ]
+  },
+  "jiren": {
+    "name": "Jiren",
+    "aliases": [],
+    "count": 7,
+    "ids": [
+      "dbw-002",
+      "dbw-140",
+      "dbw-149",
+      "dbw-360",
+      "dbw-370",
+      "dbw-430",
+      "dbw-531"
+    ]
+  },
+  "kid-buu": {
+    "name": "Kid Buu",
+    "aliases": [
+      "buu",
+      "pure buu"
+    ],
+    "count": 7,
+    "ids": [
+      "dbw-169",
+      "dbw-357",
+      "dbw-382",
+      "dbw-395",
+      "dbw-418",
+      "dbw-586",
+      "dbw-588"
+    ]
+  },
+  "whis": {
+    "name": "Whis",
+    "aliases": [],
+    "count": 7,
+    "ids": [
+      "dbw-088",
+      "dbw-437",
+      "dbw-524",
+      "dbw-526",
+      "dbw-533",
+      "dbw-538",
+      "dbw-605"
     ]
   },
   "dragon-balls": {
@@ -841,32 +1028,20 @@
       "dbw-466"
     ]
   },
-  "jiren": {
-    "name": "Jiren",
-    "aliases": [],
+  "tien": {
+    "name": "Tien",
+    "aliases": [
+      "tenshinhan",
+      "tienshinhan"
+    ],
     "count": 6,
     "ids": [
       "dbw-002",
-      "dbw-140",
-      "dbw-149",
-      "dbw-360",
-      "dbw-370",
-      "dbw-430"
-    ]
-  },
-  "kid-buu": {
-    "name": "Kid Buu",
-    "aliases": [
-      "buu",
-      "pure buu"
-    ],
-    "count": 5,
-    "ids": [
-      "dbw-169",
-      "dbw-357",
-      "dbw-382",
-      "dbw-395",
-      "dbw-418"
+      "dbw-067",
+      "dbw-156",
+      "dbw-323",
+      "dbw-364",
+      "dbw-525"
     ]
   },
   "super-buu": {
@@ -883,19 +1058,16 @@
       "dbw-417"
     ]
   },
-  "tien": {
-    "name": "Tien",
-    "aliases": [
-      "tenshinhan",
-      "tienshinhan"
-    ],
+  "videl": {
+    "name": "Videl",
+    "aliases": [],
     "count": 5,
     "ids": [
-      "dbw-002",
-      "dbw-067",
-      "dbw-156",
-      "dbw-323",
-      "dbw-364"
+      "dbw-012",
+      "dbw-153",
+      "dbw-208",
+      "dbw-527",
+      "dbw-539"
     ]
   },
   "android-21": {
@@ -910,6 +1082,20 @@
       "dbw-016",
       "dbw-017",
       "dbw-236"
+    ]
+  },
+  "majin-buu": {
+    "name": "Majin Buu",
+    "aliases": [
+      "buu",
+      "fat buu"
+    ],
+    "count": 4,
+    "ids": [
+      "dbw-099",
+      "dbw-105",
+      "dbw-439",
+      "dbw-537"
     ]
   },
   "oolong": {
@@ -934,6 +1120,20 @@
       "dbw-346"
     ]
   },
+  "supreme-kai": {
+    "name": "Supreme Kai",
+    "aliases": [
+      "shin",
+      "kaioshin"
+    ],
+    "count": 4,
+    "ids": [
+      "dbw-062",
+      "dbw-074",
+      "dbw-114",
+      "dbw-530"
+    ]
+  },
   "yamcha": {
     "name": "Yamcha",
     "aliases": [],
@@ -943,6 +1143,16 @@
       "dbw-308",
       "dbw-309",
       "dbw-323"
+    ]
+  },
+  "dr-arinsu": {
+    "name": "Dr. Arinsu",
+    "aliases": [],
+    "count": 3,
+    "ids": [
+      "dbw-071",
+      "dbw-092",
+      "dbw-563"
     ]
   },
   "glorio": {
@@ -955,17 +1165,14 @@
       "dbw-114"
     ]
   },
-  "majin-buu": {
-    "name": "Majin Buu",
-    "aliases": [
-      "buu",
-      "fat buu"
-    ],
+  "moro": {
+    "name": "Moro",
+    "aliases": [],
     "count": 3,
     "ids": [
-      "dbw-099",
-      "dbw-105",
-      "dbw-439"
+      "dbw-011",
+      "dbw-406",
+      "dbw-537"
     ]
   },
   "panzy": {
@@ -988,29 +1195,6 @@
       "dbw-344"
     ]
   },
-  "supreme-kai": {
-    "name": "Supreme Kai",
-    "aliases": [
-      "shin",
-      "kaioshin"
-    ],
-    "count": 3,
-    "ids": [
-      "dbw-062",
-      "dbw-074",
-      "dbw-114"
-    ]
-  },
-  "videl": {
-    "name": "Videl",
-    "aliases": [],
-    "count": 3,
-    "ids": [
-      "dbw-012",
-      "dbw-153",
-      "dbw-208"
-    ]
-  },
   "caulifla": {
     "name": "Caulifla",
     "aliases": [],
@@ -1029,13 +1213,24 @@
       "dbw-351"
     ]
   },
-  "dr-arinsu": {
-    "name": "Dr. Arinsu",
+  "gine": {
+    "name": "Gine",
     "aliases": [],
     "count": 2,
     "ids": [
-      "dbw-071",
-      "dbw-092"
+      "dbw-093",
+      "dbw-508"
+    ]
+  },
+  "grand-priest": {
+    "name": "Grand Priest",
+    "aliases": [
+      "daishinkan"
+    ],
+    "count": 2,
+    "ids": [
+      "dbw-002",
+      "dbw-526"
     ]
   },
   "hit": {
@@ -1054,6 +1249,27 @@
     "ids": [
       "dbw-062",
       "dbw-074"
+    ]
+  },
+  "jaco": {
+    "name": "Jaco",
+    "aliases": [
+      "jaco the galactic patrolman",
+      "galactic patrol"
+    ],
+    "count": 2,
+    "ids": [
+      "dbw-532",
+      "dbw-535"
+    ]
+  },
+  "kale": {
+    "name": "Kale",
+    "aliases": [],
+    "count": 2,
+    "ids": [
+      "dbw-002",
+      "dbw-517"
     ]
   },
   "launch": {
@@ -1079,15 +1295,6 @@
       "dbw-251"
     ]
   },
-  "moro": {
-    "name": "Moro",
-    "aliases": [],
-    "count": 2,
-    "ids": [
-      "dbw-011",
-      "dbw-406"
-    ]
-  },
   "omega-shenron": {
     "name": "Omega Shenron",
     "aliases": [],
@@ -1097,6 +1304,15 @@
       "dbw-253"
     ]
   },
+  "pan": {
+    "name": "Pan",
+    "aliases": [],
+    "count": 2,
+    "ids": [
+      "dbw-153",
+      "dbw-539"
+    ]
+  },
   "raditz": {
     "name": "Raditz",
     "aliases": [],
@@ -1104,15 +1320,6 @@
     "ids": [
       "dbw-101",
       "dbw-375"
-    ]
-  },
-  "whis": {
-    "name": "Whis",
-    "aliases": [],
-    "count": 2,
-    "ids": [
-      "dbw-088",
-      "dbw-437"
     ]
   },
   "zamasu": {
@@ -1161,6 +1368,17 @@
       "dbw-102"
     ]
   },
+  "cell-max": {
+    "name": "Cell Max",
+    "aliases": [
+      "giant cell max",
+      "super hero cell"
+    ],
+    "count": 1,
+    "ids": [
+      "dbw-545"
+    ]
+  },
   "chiaotzu": {
     "name": "Chiaotzu",
     "aliases": [],
@@ -1177,6 +1395,17 @@
       "dbw-002"
     ]
   },
+  "elec": {
+    "name": "Elec",
+    "aliases": [
+      "heeters",
+      "elec heeter"
+    ],
+    "count": 1,
+    "ids": [
+      "dbw-541"
+    ]
+  },
   "frost": {
     "name": "Frost",
     "aliases": [],
@@ -1185,12 +1414,15 @@
       "dbw-002"
     ]
   },
-  "gine": {
-    "name": "Gine",
-    "aliases": [],
+  "gas": {
+    "name": "Gas",
+    "aliases": [
+      "heeters",
+      "gas heeter"
+    ],
     "count": 1,
     "ids": [
-      "dbw-093"
+      "dbw-541"
     ]
   },
   "gomah": {
@@ -1212,14 +1444,15 @@
       "dbw-474"
     ]
   },
-  "grand-priest": {
-    "name": "Grand Priest",
+  "granolah": {
+    "name": "Granolah",
     "aliases": [
-      "daishinkan"
+      "granola",
+      "cerealian"
     ],
     "count": 1,
     "ids": [
-      "dbw-002"
+      "dbw-542"
     ]
   },
   "guldo": {
@@ -1238,14 +1471,6 @@
     "count": 1,
     "ids": [
       "dbw-393"
-    ]
-  },
-  "kale": {
-    "name": "Kale",
-    "aliases": [],
-    "count": 1,
-    "ids": [
-      "dbw-002"
     ]
   },
   "karoly": {
@@ -1303,12 +1528,15 @@
       "dbw-338"
     ]
   },
-  "pan": {
-    "name": "Pan",
-    "aliases": [],
+  "pui-pui": {
+    "name": "Pui Pui",
+    "aliases": [
+      "pocus",
+      "babidi minion"
+    ],
     "count": 1,
     "ids": [
-      "dbw-153"
+      "dbw-521"
     ]
   },
   "ribrianne": {
@@ -1317,6 +1545,17 @@
     "count": 1,
     "ids": [
       "dbw-002"
+    ]
+  },
+  "saibaman": {
+    "name": "Saibaman",
+    "aliases": [
+      "saibamen",
+      "baioman"
+    ],
+    "count": 1,
+    "ids": [
+      "dbw-522"
     ]
   },
   "shallot": {
@@ -1349,6 +1588,17 @@
     "count": 1,
     "ids": [
       "dbw-238"
+    ]
+  },
+  "vados": {
+    "name": "Vados",
+    "aliases": [
+      "angel vados",
+      "universe 6 angel"
+    ],
+    "count": 1,
+    "ids": [
+      "dbw-526"
     ]
   },
   "zeno": {
